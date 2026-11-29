@@ -370,19 +370,17 @@ const has_media = !!(videoSrc || imageAsset)
           entries.forEach((entry) => {
             const video = entry.target as HTMLVideoElement
 
-            if (entry.isIntersecting) {
-              if (!video.src) {
-                video.src = video.dataset.src!
-                if (video.matches('video[data-bg-video]')) {
-                  video.addEventListener('loadedmetadata', () => syncVideoSize(video), {
-                    once: true
-                  })
-                }
+            if (entry.isIntersecting && !video.src) {
+              video.src = video.dataset.src!
+              if (video.matches('video[data-bg-video]')) {
+                video.addEventListener('loadedmetadata', () => syncVideoSize(video), {
+                  once: true
+                })
               }
-              video.play()
-            } else {
-              video.pause()
             }
+            if (video.readyState < video.HAVE_FUTURE_DATA) video.autoplay = entry.isIntersecting
+            else if (entry.isIntersecting) video.play()
+            else video.pause()
           })
         },
         { threshold: 0.1 }
