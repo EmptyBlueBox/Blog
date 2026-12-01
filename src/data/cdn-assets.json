@@ -321,7 +321,7 @@
     "posts/f2l-nonstandard/images/steps-k01-1.svg": "posts/f2l-nonstandard/images/32efda61acbb/steps-k01-1.svg",
     "posts/f2l-nonstandard/images/steps-k01-2.svg": "posts/f2l-nonstandard/images/6cbf8ac4a7c5/steps-k01-2.svg",
     "posts/f2l-nonstandard/images/steps-k01-3.svg": "posts/f2l-nonstandard/images/a9e7317fc850/steps-k01-3.svg",
-    "posts/f2l-nonstandard/images/cover.webp": "posts/f2l-nonstandard/images/fb1bf9f117dc/cover.webp",
+    "posts/f2l-nonstandard/images/cover.webp": "posts/f2l-nonstandard/images/61fb6fbf4db6/cover.webp",
     "posts/f2l-nonstandard/images/a01m.svg": "posts/f2l-nonstandard/images/260d07473705/a01m.svg",
     "posts/f2l-nonstandard/images/a02m.svg": "posts/f2l-nonstandard/images/56a539009dee/a02m.svg",
     "posts/f2l-nonstandard/images/a05m.svg": "posts/f2l-nonstandard/images/9bc541d1632e/a05m.svg",
@@ -440,28 +440,16 @@
     "posts/covers/images/how-compilers-work.png": "posts/covers/images/dbce339e4b49/how-compilers-work.png",
     "posts/covers/images/operating-systems.jpeg": "posts/covers/images/56bd9c0a0bda/operating-systems.jpeg",
     "posts/covers/images/qdb.jpeg": "posts/covers/images/02d4cf9ba3ff/qdb.jpeg",
-    "posts/covers/images/real-world-rl.png": "posts/covers/images/7b2f15b90b97/real-world-rl.png",
-    "posts/covers/images/retargeting.png": "posts/covers/images/3cf408eed122/retargeting.png",
     "posts/covers/images/tardis-clara.jpeg": "posts/covers/images/e344c0595bba/tardis-clara.jpeg",
-    "posts/covers/images/thumbnail-test-1.jpg": "posts/covers/images/8221c090d90e/thumbnail-test-1.jpg",
     "posts/covers/images/thumbnail-test-4.jpg": "posts/covers/images/81021b30cb43/thumbnail-test-4.jpg",
     "projects/dextercap/images/dextercap-full.png": "projects/dextercap/images/c6deaefbfd59/dextercap-full.png",
     "projects/publications/images/contrack-teaser-480p-poster.webp": "projects/publications/images/1b6c6184999a/contrack-teaser-480p-poster.webp",
-    "projects/publications/images/course2note.png": "projects/publications/images/371083029244/course2note.png",
-    "projects/publications/images/course-review.png": "projects/publications/images/ff8185387a22/course-review.png",
     "projects/publications/images/dexterhand-poster.webp": "projects/publications/images/9f97bb4f4b72/dexterhand-poster.webp",
     "projects/publications/images/fact-poster.webp": "projects/publications/images/06ac0fc8d185/fact-poster.webp",
     "projects/publications/images/fingr-poster.webp": "projects/publications/images/0be2fea04047/fingr-poster.webp",
     "projects/publications/images/gsworld.png": "projects/publications/images/16bc75080e98/gsworld.png",
     "projects/publications/images/gsworld-poster.webp": "projects/publications/images/367e17f310f5/gsworld-poster.webp",
-    "projects/publications/images/idv.png": "projects/publications/images/bd738bd8d934/idv.png",
-    "projects/publications/images/layout-pipeline.png": "projects/publications/images/769bcc303bcb/layout-pipeline.png",
-    "projects/publications/images/motion-matching.png": "projects/publications/images/6ce851f053ed/motion-matching.png",
-    "projects/publications/images/my-website.png": "projects/publications/images/673717e4d992/my-website.png",
-    "projects/publications/images/phymano.png": "projects/publications/images/15e548eba0c2/phymano.png",
     "projects/publications/images/roboverse-official.jpg": "projects/publications/images/de8194f83e8d/roboverse-official.jpg",
-    "projects/publications/images/thesis-template.png": "projects/publications/images/e79512a365e1/thesis-template.png",
-    "projects/publications/images/treehole-starred-saver.png": "projects/publications/images/ed6c66023e8f/treehole-starred-saver.png",
     "projects/publications/images/xl-vla-teaser-poster.webp": "projects/publications/images/d5750a1e8ca5/xl-vla-teaser-poster.webp",
     "projects/contrack/images/teaser.jpg": "projects/contrack/images/0f8f08bc3ba1/teaser.jpg",
     "site/og/social-card.jpg": "site/og/c3a94bcc78e8/social-card.jpg",
@@ -515,7 +503,19 @@
     "posts/blindfold/images/blindfold-speffz-corners.svg": "posts/blindfold/images/a319403de0d3/blindfold-speffz-corners.svg",
     "posts/blindfold/images/blindfold-chichu-edges.svg": "posts/blindfold/images/c268ba2604f5/blindfold-chichu-edges.svg",
     "posts/blindfold/images/blindfold-speffz-edges.svg": "posts/blindfold/images/d42f998e3b39/blindfold-speffz-edges.svg",
-    "posts/blindfold/images/blindfold-custom-corners.svg": "posts/blindfold/images/e9b07effd47d/blindfold-custom-corners.svg"
+    "posts/blindfold/images/blindfold-custom-corners.svg": "posts/blindfold/images/e9b07effd47d/blindfold-custom-corners.svg",
+    "posts/covers/images/human-demo.webp": "posts/covers/images/b1230720ea37/human-demo.webp",
+    "posts/covers/images/retargeting.webp": "posts/covers/images/caa29483bca5/retargeting.webp",
+    "posts/covers/images/real-world-rl.webp": "posts/covers/images/8a9cbb40b5dd/real-world-rl.webp",
+    "projects/publications/images/motion-matching.webp": "projects/publications/images/5a78925d8a61/motion-matching.webp",
+    "projects/publications/images/phymano.webp": "projects/publications/images/295c05a17e38/phymano.webp",
+    "projects/publications/images/layout-design.webp": "projects/publications/images/c77e2b190b6c/layout-design.webp",
+    "projects/publications/images/course-review.webp": "projects/publications/images/833eb5d647ec/course-review.webp",
+    "projects/publications/images/treehole-starred-saver.webp": "projects/publications/images/813ddebf8910/treehole-starred-saver.webp",
+    "projects/publications/images/thesis-template.webp": "projects/publications/images/d9a6385f8e89/thesis-template.webp",
+    "projects/publications/images/idv.webp": "projects/publications/images/92358bafe21a/idv.webp",
+    "projects/publications/images/course2note.webp": "projects/publications/images/bab2238d80a6/course2note.webp",
+    "projects/publications/images/my-website.webp": "projects/publications/images/a716e51102b9/my-website.webp"
   },
   "objects": {
     "documents/4fccfb0019b3/cv-yutong-liang.pdf": {
@@ -3468,22 +3468,6 @@
       "bytes": 11312,
       "type": "image/svg+xml"
     },
-    "posts/f2l-nonstandard/images/fb1bf9f117dc/cover.webp": {
-      "type": "image/webp",
-      "sha256": "fb1bf9f117dce6250f81f2987737865c9e240ad1f50aba46657682ecc8c122b1",
-      "bytes": 23902,
-      "width": 1280,
-      "height": 640,
-      "variants": [
-        "posts/f2l-nonstandard/images/6bc4996bc95f/cover-80.webp",
-        "posts/f2l-nonstandard/images/4018678dce9f/cover-160.webp",
-        "posts/f2l-nonstandard/images/1817fcabce5c/cover-320.webp",
-        "posts/f2l-nonstandard/images/5271240f9080/cover-480.webp",
-        "posts/f2l-nonstandard/images/3397895b41bb/cover-640.webp",
-        "posts/f2l-nonstandard/images/e2e27821c178/cover-960.webp",
-        "posts/f2l-nonstandard/images/b5168bfbad0c/cover-1280.webp"
-      ]
-    },
     "projects/fingr/images/afff1c6f01c9/pipeline-light.svg": {
       "type": "image/svg+xml",
       "sha256": "afff1c6f01c9986871ae76007dc5c2490554fea504fe082e1b7af34a42ec2625",
@@ -4512,136 +4496,6 @@
       "width": 1280,
       "height": 452
     },
-    "posts/covers/images/7b2f15b90b97/real-world-rl.png": {
-      "type": "image/png",
-      "sha256": "7b2f15b90b9706b71c52c6ea4cf7e94e8f834eed316e84a40c4ed0d758569bf0",
-      "bytes": 1500326,
-      "width": 1600,
-      "height": 900,
-      "variants": [
-        "posts/covers/images/179404e422fd/real-world-rl-80.webp",
-        "posts/covers/images/c676707ff6b5/real-world-rl-160.webp",
-        "posts/covers/images/0646f39955dd/real-world-rl-320.webp",
-        "posts/covers/images/666fe2c128c9/real-world-rl-480.webp",
-        "posts/covers/images/b93a93548ac3/real-world-rl-640.webp",
-        "posts/covers/images/ff3927c1a07c/real-world-rl-960.webp",
-        "posts/covers/images/9826f86b9f21/real-world-rl-1280.webp"
-      ]
-    },
-    "posts/covers/images/179404e422fd/real-world-rl-80.webp": {
-      "type": "image/webp",
-      "sha256": "179404e422fd8cf64c364143a26f4efbaab442f6786c31adf04c1e3c9f1dc759",
-      "bytes": 344,
-      "width": 80,
-      "height": 45
-    },
-    "posts/covers/images/ff3927c1a07c/real-world-rl-960.webp": {
-      "type": "image/webp",
-      "sha256": "ff3927c1a07c26eda6522e926cb01b9a483aecec4e2cf57a8dc942e26e38fad4",
-      "bytes": 7758,
-      "width": 960,
-      "height": 540
-    },
-    "posts/covers/images/c676707ff6b5/real-world-rl-160.webp": {
-      "type": "image/webp",
-      "sha256": "c676707ff6b56224d2837703f27fdc8f326ae075114df0feb829ef811496832c",
-      "bytes": 704,
-      "width": 160,
-      "height": 90
-    },
-    "posts/covers/images/b93a93548ac3/real-world-rl-640.webp": {
-      "type": "image/webp",
-      "sha256": "b93a93548ac33f0b10ff2695ea901de2b4266b1033da80999e95568c86848bac",
-      "bytes": 3932,
-      "width": 640,
-      "height": 360
-    },
-    "posts/covers/images/0646f39955dd/real-world-rl-320.webp": {
-      "type": "image/webp",
-      "sha256": "0646f39955dd86afd7ee38ad3eeaf26a0841e9bebaaff1dd5afef094b62b1a10",
-      "bytes": 1556,
-      "width": 320,
-      "height": 180
-    },
-    "posts/covers/images/666fe2c128c9/real-world-rl-480.webp": {
-      "type": "image/webp",
-      "sha256": "666fe2c128c9809d8d8ca207ad3d7244555e7f393a2dc3fffa308ec549669c47",
-      "bytes": 2640,
-      "width": 480,
-      "height": 270
-    },
-    "posts/covers/images/9826f86b9f21/real-world-rl-1280.webp": {
-      "type": "image/webp",
-      "sha256": "9826f86b9f2106c5fdcc9a7a6040b3fa4b5e0cbfc86c7b7216961f0919177c51",
-      "bytes": 13568,
-      "width": 1280,
-      "height": 720
-    },
-    "posts/covers/images/3cf408eed122/retargeting.png": {
-      "type": "image/png",
-      "sha256": "3cf408eed1220aa2b027e84e80f2201801f7fb6c85371a61e913387dd649dba2",
-      "bytes": 1425911,
-      "width": 1600,
-      "height": 900,
-      "variants": [
-        "posts/covers/images/336012448bcf/retargeting-80.webp",
-        "posts/covers/images/36c6b34d320c/retargeting-160.webp",
-        "posts/covers/images/eedeef213e4a/retargeting-320.webp",
-        "posts/covers/images/b041e2e5cfaf/retargeting-480.webp",
-        "posts/covers/images/3d72c0dd9f32/retargeting-640.webp",
-        "posts/covers/images/20a9f260156b/retargeting-960.webp",
-        "posts/covers/images/bc0c8c1d7e88/retargeting-1280.webp"
-      ]
-    },
-    "posts/covers/images/336012448bcf/retargeting-80.webp": {
-      "type": "image/webp",
-      "sha256": "336012448bcf51b52973e44337cdfc87aa3d8db6ea928dbb60ca4b24509d7265",
-      "bytes": 492,
-      "width": 80,
-      "height": 45
-    },
-    "posts/covers/images/20a9f260156b/retargeting-960.webp": {
-      "type": "image/webp",
-      "sha256": "20a9f260156bcc838334e2e635f90adfc48c1cfdd1942b8cdfc4597d5911089b",
-      "bytes": 10776,
-      "width": 960,
-      "height": 540
-    },
-    "posts/covers/images/eedeef213e4a/retargeting-320.webp": {
-      "type": "image/webp",
-      "sha256": "eedeef213e4a33b4af4ee77222c633b21c8cfcb30c956f50a8c025f38033b14d",
-      "bytes": 2728,
-      "width": 320,
-      "height": 180
-    },
-    "posts/covers/images/b041e2e5cfaf/retargeting-480.webp": {
-      "type": "image/webp",
-      "sha256": "b041e2e5cfaf4b4452d20327a4203ca15f76840d126434faad342728c6937469",
-      "bytes": 4548,
-      "width": 480,
-      "height": 270
-    },
-    "posts/covers/images/3d72c0dd9f32/retargeting-640.webp": {
-      "type": "image/webp",
-      "sha256": "3d72c0dd9f32e34b6c74d6e99810038dbedcdb801c06e1a59fd7f441b9fdd235",
-      "bytes": 6492,
-      "width": 640,
-      "height": 360
-    },
-    "posts/covers/images/36c6b34d320c/retargeting-160.webp": {
-      "type": "image/webp",
-      "sha256": "36c6b34d320ccc90a5c5302db8357569325f2b17b5d8bcc9ddb4be08da933c50",
-      "bytes": 1114,
-      "width": 160,
-      "height": 90
-    },
-    "posts/covers/images/bc0c8c1d7e88/retargeting-1280.webp": {
-      "type": "image/webp",
-      "sha256": "bc0c8c1d7e884decb22388e6e535969da55d74680ca6334b396539b4738ad43c",
-      "bytes": 15604,
-      "width": 1280,
-      "height": 720
-    },
     "posts/covers/images/e344c0595bba/tardis-clara.jpeg": {
       "type": "image/jpeg",
       "sha256": "e344c0595bba9e29cabb2bf5585b4c1578233fe0705f0e74f993b9c1617a3ada",
@@ -4690,71 +4544,6 @@
       "bytes": 30554,
       "width": 480,
       "height": 218
-    },
-    "posts/covers/images/8221c090d90e/thumbnail-test-1.jpg": {
-      "type": "image/jpeg",
-      "sha256": "8221c090d90ebe6d8e4f8b54c46a37ad69d54391f6097ce2031cbc5629ea43c4",
-      "bytes": 129452,
-      "width": 1600,
-      "height": 900,
-      "variants": [
-        "posts/covers/images/943b60976192/thumbnail-test-1-80.webp",
-        "posts/covers/images/ce26ed4a3dc6/thumbnail-test-1-160.webp",
-        "posts/covers/images/9dece7ad0388/thumbnail-test-1-320.webp",
-        "posts/covers/images/a17328a050f0/thumbnail-test-1-480.webp",
-        "posts/covers/images/2c1135cc0b06/thumbnail-test-1-640.webp",
-        "posts/covers/images/6125b66c4dec/thumbnail-test-1-960.webp",
-        "posts/covers/images/a52d746da143/thumbnail-test-1-1280.webp"
-      ]
-    },
-    "posts/covers/images/9dece7ad0388/thumbnail-test-1-320.webp": {
-      "type": "image/webp",
-      "sha256": "9dece7ad03885e25862e32820b9c0d08e65556ab0e1ef473cc4c62628bbea035",
-      "bytes": 4390,
-      "width": 320,
-      "height": 180
-    },
-    "posts/covers/images/2c1135cc0b06/thumbnail-test-1-640.webp": {
-      "type": "image/webp",
-      "sha256": "2c1135cc0b0681357d130570ebf0b46e9ad499e72d2560cca884ce1f27336ffb",
-      "bytes": 12552,
-      "width": 640,
-      "height": 360
-    },
-    "posts/covers/images/943b60976192/thumbnail-test-1-80.webp": {
-      "type": "image/webp",
-      "sha256": "943b609761929c32f444a6decec07e538f1f74f7cc7da4eb2550c05e97b5de74",
-      "bytes": 706,
-      "width": 80,
-      "height": 45
-    },
-    "posts/covers/images/a17328a050f0/thumbnail-test-1-480.webp": {
-      "type": "image/webp",
-      "sha256": "a17328a050f0b1e8061211935fee53e3c5079461b2f14af133dab980df4b9615",
-      "bytes": 8106,
-      "width": 480,
-      "height": 270
-    },
-    "posts/covers/images/ce26ed4a3dc6/thumbnail-test-1-160.webp": {
-      "type": "image/webp",
-      "sha256": "ce26ed4a3dc6c56d6d177ef7a2906f2b62386d06a70994a8ba08aa47d0c5deac",
-      "bytes": 1658,
-      "width": 160,
-      "height": 90
-    },
-    "posts/covers/images/6125b66c4dec/thumbnail-test-1-960.webp": {
-      "type": "image/webp",
-      "sha256": "6125b66c4dec37dd91d9fc5006f16bd645f46f00cc91fe9e9ae50e463cac2e3e",
-      "bytes": 22198,
-      "width": 960,
-      "height": 540
-    },
-    "posts/covers/images/a52d746da143/thumbnail-test-1-1280.webp": {
-      "type": "image/webp",
-      "sha256": "a52d746da1438388611df643c1d72065e65b707ed5950b7c69bfecb9b5ce991e",
-      "bytes": 33540,
-      "width": 1280,
-      "height": 720
     },
     "posts/covers/images/81021b30cb43/thumbnail-test-4.jpg": {
       "type": "image/jpeg",
@@ -4886,104 +4675,6 @@
       "bytes": 3294,
       "width": 480,
       "height": 270
-    },
-    "projects/publications/images/371083029244/course2note.png": {
-      "type": "image/png",
-      "sha256": "371083029244456204e37392ec65d1e6697f15bb51cd2bcaafda35343f7c480e",
-      "bytes": 207683,
-      "width": 652,
-      "height": 360,
-      "variants": [
-        "projects/publications/images/219ee40ac66e/course2note-240.webp",
-        "projects/publications/images/c69beacff791/course2note-320.webp",
-        "projects/publications/images/18cbd6dedab1/course2note-400.webp",
-        "projects/publications/images/ccf5ec52052c/course2note-480.webp",
-        "projects/publications/images/4b0b72ea1793/course2note-652.webp"
-      ]
-    },
-    "projects/publications/images/ccf5ec52052c/course2note-480.webp": {
-      "type": "image/webp",
-      "sha256": "ccf5ec52052ce581d051736d19e05752206eb70402370a8c6b1551e847b3dd0e",
-      "bytes": 5172,
-      "width": 480,
-      "height": 265
-    },
-    "projects/publications/images/219ee40ac66e/course2note-240.webp": {
-      "type": "image/webp",
-      "sha256": "219ee40ac66ee058d720d6a9e5487faf9a463157825045b5bc123543abe29ed6",
-      "bytes": 1882,
-      "width": 240,
-      "height": 133
-    },
-    "projects/publications/images/c69beacff791/course2note-320.webp": {
-      "type": "image/webp",
-      "sha256": "c69beacff7917e28e9d4fed7fe0c77d15b6c49ffbea415afac84dc3ea2629431",
-      "bytes": 2890,
-      "width": 320,
-      "height": 177
-    },
-    "projects/publications/images/18cbd6dedab1/course2note-400.webp": {
-      "type": "image/webp",
-      "sha256": "18cbd6dedab12258d2478e1a97cf206fbc7d406d857267424c3d765ec7081237",
-      "bytes": 3920,
-      "width": 400,
-      "height": 221
-    },
-    "projects/publications/images/4b0b72ea1793/course2note-652.webp": {
-      "type": "image/webp",
-      "sha256": "4b0b72ea17937545e07e10957aef8e1c0868e71eeb6565047d9bb79bbcd44fca",
-      "bytes": 8004,
-      "width": 652,
-      "height": 360
-    },
-    "projects/publications/images/ff8185387a22/course-review.png": {
-      "type": "image/png",
-      "sha256": "ff8185387a221c5f7a9cb4a0eec3aa657a04aa4f37c45ad823e83b0a4d9233a6",
-      "bytes": 264057,
-      "width": 652,
-      "height": 360,
-      "variants": [
-        "projects/publications/images/655fa96c9ff9/course-review-240.webp",
-        "projects/publications/images/bff4e7ba4d37/course-review-320.webp",
-        "projects/publications/images/062f1881a677/course-review-400.webp",
-        "projects/publications/images/82c9c8ac9eb0/course-review-480.webp",
-        "projects/publications/images/3ce45b679432/course-review-652.webp"
-      ]
-    },
-    "projects/publications/images/bff4e7ba4d37/course-review-320.webp": {
-      "type": "image/webp",
-      "sha256": "bff4e7ba4d37e31dee0df50a87e15ecaae7d97388fc5edf3340c99afdd73c2d5",
-      "bytes": 4654,
-      "width": 320,
-      "height": 177
-    },
-    "projects/publications/images/655fa96c9ff9/course-review-240.webp": {
-      "type": "image/webp",
-      "sha256": "655fa96c9ff9ef5607df78eaaad7a61107b9e9b76932d3eeae5d9d6c25749882",
-      "bytes": 3210,
-      "width": 240,
-      "height": 133
-    },
-    "projects/publications/images/062f1881a677/course-review-400.webp": {
-      "type": "image/webp",
-      "sha256": "062f1881a6775ee0655d60a2bd1af0c5ffe5d40416500c285f67f6645b3ef656",
-      "bytes": 6136,
-      "width": 400,
-      "height": 221
-    },
-    "projects/publications/images/3ce45b679432/course-review-652.webp": {
-      "type": "image/webp",
-      "sha256": "3ce45b6794320b82dd67b586635523fe7b02beb389ff7ff7415d97fba262ad43",
-      "bytes": 10900,
-      "width": 652,
-      "height": 360
-    },
-    "projects/publications/images/82c9c8ac9eb0/course-review-480.webp": {
-      "type": "image/webp",
-      "sha256": "82c9c8ac9eb002e73a23d809e4cdcbc32c064b168a1e828a45c803e37d2cfff9",
-      "bytes": 7520,
-      "width": 480,
-      "height": 265
     },
     "projects/publications/images/9f97bb4f4b72/dexterhand-poster.webp": {
       "type": "image/webp",
@@ -5166,251 +4857,6 @@
       "width": 640,
       "height": 360
     },
-    "projects/publications/images/bd738bd8d934/idv.png": {
-      "type": "image/png",
-      "sha256": "bd738bd8d934cf9165765c06298510a42a4a4e6a84b93bffc014ceaedf15991b",
-      "bytes": 355062,
-      "width": 652,
-      "height": 360,
-      "variants": [
-        "projects/publications/images/7e7194a4e9de/idv-240.webp",
-        "projects/publications/images/f6ba581287fb/idv-320.webp",
-        "projects/publications/images/49dc616bb07b/idv-400.webp",
-        "projects/publications/images/91f23543e520/idv-480.webp",
-        "projects/publications/images/e4174dcc6eef/idv-652.webp"
-      ]
-    },
-    "projects/publications/images/7e7194a4e9de/idv-240.webp": {
-      "type": "image/webp",
-      "sha256": "7e7194a4e9de59517f0354f9b73977bb4ba59c7d4e17a9fd31067c5888543954",
-      "bytes": 5176,
-      "width": 240,
-      "height": 133
-    },
-    "projects/publications/images/49dc616bb07b/idv-400.webp": {
-      "type": "image/webp",
-      "sha256": "49dc616bb07b64ac16da654de986a9d7b94b108c199bcea5da6c2d138faaadec",
-      "bytes": 11836,
-      "width": 400,
-      "height": 221
-    },
-    "projects/publications/images/f6ba581287fb/idv-320.webp": {
-      "type": "image/webp",
-      "sha256": "f6ba581287fb65d6c054afb2e52ce9300b43e3e1f4819ebefe305093525e8c62",
-      "bytes": 8392,
-      "width": 320,
-      "height": 177
-    },
-    "projects/publications/images/91f23543e520/idv-480.webp": {
-      "type": "image/webp",
-      "sha256": "91f23543e520fe93d42aacec8152b7a1a3c7a21614db3c53115ffd1dbea6d91e",
-      "bytes": 15672,
-      "width": 480,
-      "height": 265
-    },
-    "projects/publications/images/e4174dcc6eef/idv-652.webp": {
-      "type": "image/webp",
-      "sha256": "e4174dcc6eefae8acba02b51d66676250b1592566a74740a4e6fa59f086e69ff",
-      "bytes": 25276,
-      "width": 652,
-      "height": 360
-    },
-    "projects/publications/images/769bcc303bcb/layout-pipeline.png": {
-      "type": "image/png",
-      "sha256": "769bcc303bcb633ee5929f959724883f0b44b3f19fdeed0cb905bd71281f0b42",
-      "bytes": 322851,
-      "width": 652,
-      "height": 360,
-      "variants": [
-        "projects/publications/images/29175084943b/layout-pipeline-240.webp",
-        "projects/publications/images/34f24451b08c/layout-pipeline-320.webp",
-        "projects/publications/images/53cc68c8c07e/layout-pipeline-400.webp",
-        "projects/publications/images/d1170e19424c/layout-pipeline-480.webp",
-        "projects/publications/images/038eb56d61c3/layout-pipeline-652.webp"
-      ]
-    },
-    "projects/publications/images/53cc68c8c07e/layout-pipeline-400.webp": {
-      "type": "image/webp",
-      "sha256": "53cc68c8c07ea608f46ddda5c93b31a8e3b384dcd1c2257f97ce03431bf8cb14",
-      "bytes": 8414,
-      "width": 400,
-      "height": 221
-    },
-    "projects/publications/images/29175084943b/layout-pipeline-240.webp": {
-      "type": "image/webp",
-      "sha256": "29175084943ba5941459651d020d48150ecb0cf2905c8adcc1b59020efd7adf7",
-      "bytes": 4094,
-      "width": 240,
-      "height": 133
-    },
-    "projects/publications/images/34f24451b08c/layout-pipeline-320.webp": {
-      "type": "image/webp",
-      "sha256": "34f24451b08cfd870c14f644e224a09d7a14103668bb6ce6ff935bc5fbe00fd4",
-      "bytes": 6170,
-      "width": 320,
-      "height": 177
-    },
-    "projects/publications/images/d1170e19424c/layout-pipeline-480.webp": {
-      "type": "image/webp",
-      "sha256": "d1170e19424c6d0eeb36ed7550967ff22f9dce6c098b7340bcdebc7028e1dbc0",
-      "bytes": 10878,
-      "width": 480,
-      "height": 265
-    },
-    "projects/publications/images/038eb56d61c3/layout-pipeline-652.webp": {
-      "type": "image/webp",
-      "sha256": "038eb56d61c376c9c69ec5137fda86d9bf6e53d7bdc8fc0df8c69198d0b7add9",
-      "bytes": 16612,
-      "width": 652,
-      "height": 360
-    },
-    "projects/publications/images/6ce851f053ed/motion-matching.png": {
-      "type": "image/png",
-      "sha256": "6ce851f053edf9ad7893bd1864778426d7468414c65c7fdff9b5ebdc9ee12874",
-      "bytes": 247777,
-      "width": 652,
-      "height": 360,
-      "variants": [
-        "projects/publications/images/8c3baa3fa9a6/motion-matching-240.webp",
-        "projects/publications/images/e48d465d8c6a/motion-matching-320.webp",
-        "projects/publications/images/0e46dd6e0f73/motion-matching-400.webp",
-        "projects/publications/images/09fbe8d0939b/motion-matching-480.webp",
-        "projects/publications/images/a19841365e94/motion-matching-652.webp"
-      ]
-    },
-    "projects/publications/images/0e46dd6e0f73/motion-matching-400.webp": {
-      "type": "image/webp",
-      "sha256": "0e46dd6e0f7312da2560a2dd0ca1f822749c5e37118f79eee7a1070c64e9ad22",
-      "bytes": 6222,
-      "width": 400,
-      "height": 221
-    },
-    "projects/publications/images/09fbe8d0939b/motion-matching-480.webp": {
-      "type": "image/webp",
-      "sha256": "09fbe8d0939b9642804acebb61d4e62e9c3ba417f25e86818eaf633c1f8aa818",
-      "bytes": 7954,
-      "width": 480,
-      "height": 265
-    },
-    "projects/publications/images/a19841365e94/motion-matching-652.webp": {
-      "type": "image/webp",
-      "sha256": "a19841365e94a5f27f1e33594e7fc842ed40d43a24012033d69d67f2a38bd786",
-      "bytes": 11648,
-      "width": 652,
-      "height": 360
-    },
-    "projects/publications/images/e48d465d8c6a/motion-matching-320.webp": {
-      "type": "image/webp",
-      "sha256": "e48d465d8c6afb61cfffe64fe70a29281ffb0518ba3c42e0b033101a12217b64",
-      "bytes": 4654,
-      "width": 320,
-      "height": 177
-    },
-    "projects/publications/images/8c3baa3fa9a6/motion-matching-240.webp": {
-      "type": "image/webp",
-      "sha256": "8c3baa3fa9a694ac74a6f7fb424628de13c28de246f624c85a7d2986aee16186",
-      "bytes": 3190,
-      "width": 240,
-      "height": 133
-    },
-    "projects/publications/images/673717e4d992/my-website.png": {
-      "type": "image/png",
-      "sha256": "673717e4d99293cd0f8f0eee8c301d176d200848bc2075c36ba7d307ea530010",
-      "bytes": 258549,
-      "width": 652,
-      "height": 360,
-      "variants": [
-        "projects/publications/images/05e72f7e70cb/my-website-240.webp",
-        "projects/publications/images/0246ded8e38c/my-website-320.webp",
-        "projects/publications/images/d42a163d6f5f/my-website-400.webp",
-        "projects/publications/images/cf0a57b219d1/my-website-480.webp",
-        "projects/publications/images/17cb713f52fd/my-website-652.webp"
-      ]
-    },
-    "projects/publications/images/d42a163d6f5f/my-website-400.webp": {
-      "type": "image/webp",
-      "sha256": "d42a163d6f5f4cb5579f74ee8502700b8b9e71285274ba8bbd7c7c058b90c7fb",
-      "bytes": 7238,
-      "width": 400,
-      "height": 221
-    },
-    "projects/publications/images/17cb713f52fd/my-website-652.webp": {
-      "type": "image/webp",
-      "sha256": "17cb713f52fd7073e66a355ab76dda73b93897944814ece3a868b9f24b725c4e",
-      "bytes": 14044,
-      "width": 652,
-      "height": 360
-    },
-    "projects/publications/images/0246ded8e38c/my-website-320.webp": {
-      "type": "image/webp",
-      "sha256": "0246ded8e38c130c7dbd210a59649d4510084cef7fff5569ef23fb339d5436f9",
-      "bytes": 5286,
-      "width": 320,
-      "height": 177
-    },
-    "projects/publications/images/05e72f7e70cb/my-website-240.webp": {
-      "type": "image/webp",
-      "sha256": "05e72f7e70cb5cd34ab5b69f9d88b7dcf7e8a4e0a2de70f72d4e8a4b3a0c6bf9",
-      "bytes": 3562,
-      "width": 240,
-      "height": 133
-    },
-    "projects/publications/images/cf0a57b219d1/my-website-480.webp": {
-      "type": "image/webp",
-      "sha256": "cf0a57b219d105dda6e6cf4b340756f7f0d05393e565fe635fd4ac2a5b79c4c8",
-      "bytes": 9458,
-      "width": 480,
-      "height": 265
-    },
-    "projects/publications/images/15e548eba0c2/phymano.png": {
-      "type": "image/png",
-      "sha256": "15e548eba0c29983dd95a4cceff1206e5cd1ac13d30b0cdde3283f13ee42cc88",
-      "bytes": 225314,
-      "width": 652,
-      "height": 360,
-      "variants": [
-        "projects/publications/images/977505093043/phymano-240.webp",
-        "projects/publications/images/dbde787cde74/phymano-320.webp",
-        "projects/publications/images/83dbdcfd64c3/phymano-400.webp",
-        "projects/publications/images/b3ccd0566283/phymano-480.webp",
-        "projects/publications/images/fd29af6768ff/phymano-652.webp"
-      ]
-    },
-    "projects/publications/images/977505093043/phymano-240.webp": {
-      "type": "image/webp",
-      "sha256": "977505093043ddb8c83f238c48a0d9f026d15ebedaf01ca5d94dd9ed3c687f56",
-      "bytes": 1726,
-      "width": 240,
-      "height": 133
-    },
-    "projects/publications/images/fd29af6768ff/phymano-652.webp": {
-      "type": "image/webp",
-      "sha256": "fd29af6768ffd64b131682784882a208b4aa1c7528be01aeff6bf00d5f281aa9",
-      "bytes": 6548,
-      "width": 652,
-      "height": 360
-    },
-    "projects/publications/images/83dbdcfd64c3/phymano-400.webp": {
-      "type": "image/webp",
-      "sha256": "83dbdcfd64c3d61b79a3ed792309922cae9fcd52ad0ee47a1dab3ebe8550de4e",
-      "bytes": 3490,
-      "width": 400,
-      "height": 221
-    },
-    "projects/publications/images/dbde787cde74/phymano-320.webp": {
-      "type": "image/webp",
-      "sha256": "dbde787cde74ba3093cbdf765a782af55f3add0a4632367f102858e4992dccb9",
-      "bytes": 2580,
-      "width": 320,
-      "height": 177
-    },
-    "projects/publications/images/b3ccd0566283/phymano-480.webp": {
-      "type": "image/webp",
-      "sha256": "b3ccd0566283acce8d70caaccf1e31414d6302ab51940598d62380ef2034cb12",
-      "bytes": 4378,
-      "width": 480,
-      "height": 265
-    },
     "projects/publications/images/de8194f83e8d/roboverse-official.jpg": {
       "type": "image/jpeg",
       "sha256": "de8194f83e8d9f5496732f4ce299efb5ef3af76a904836a095fc60f199f9e974",
@@ -5467,104 +4913,6 @@
       "bytes": 41646,
       "width": 800,
       "height": 384
-    },
-    "projects/publications/images/e79512a365e1/thesis-template.png": {
-      "type": "image/png",
-      "sha256": "e79512a365e1a4785242f962f5df5d2cb3b25e5e1a95f84bb28733f50ad0c00f",
-      "bytes": 251878,
-      "width": 652,
-      "height": 360,
-      "variants": [
-        "projects/publications/images/5d81873e1d22/thesis-template-240.webp",
-        "projects/publications/images/e4d692eb8bee/thesis-template-320.webp",
-        "projects/publications/images/b9ac3cb204c3/thesis-template-400.webp",
-        "projects/publications/images/a33ad50cdeef/thesis-template-480.webp",
-        "projects/publications/images/0461ecd9bcee/thesis-template-652.webp"
-      ]
-    },
-    "projects/publications/images/5d81873e1d22/thesis-template-240.webp": {
-      "type": "image/webp",
-      "sha256": "5d81873e1d22f5a46b3c1a456ef85270dc3e267d9a5c06c81ed09744488afa2c",
-      "bytes": 3604,
-      "width": 240,
-      "height": 133
-    },
-    "projects/publications/images/a33ad50cdeef/thesis-template-480.webp": {
-      "type": "image/webp",
-      "sha256": "a33ad50cdeefefb4b4c057bc3317eb133c019d333c7373076cadb36760454ab2",
-      "bytes": 9130,
-      "width": 480,
-      "height": 265
-    },
-    "projects/publications/images/e4d692eb8bee/thesis-template-320.webp": {
-      "type": "image/webp",
-      "sha256": "e4d692eb8bee79faa71cfdf19a58fd3040a2778254dd7549b205a40ab38c9bcf",
-      "bytes": 5206,
-      "width": 320,
-      "height": 177
-    },
-    "projects/publications/images/b9ac3cb204c3/thesis-template-400.webp": {
-      "type": "image/webp",
-      "sha256": "b9ac3cb204c3484092ae23cc43641cd7143b78fec4bd070527997886a0a7acfa",
-      "bytes": 7082,
-      "width": 400,
-      "height": 221
-    },
-    "projects/publications/images/0461ecd9bcee/thesis-template-652.webp": {
-      "type": "image/webp",
-      "sha256": "0461ecd9bceec2d3d0a3a8f6500b3b24099bee4b8a5b63d94f9cfbd12c4e4fa2",
-      "bytes": 14320,
-      "width": 652,
-      "height": 360
-    },
-    "projects/publications/images/ed6c66023e8f/treehole-starred-saver.png": {
-      "type": "image/png",
-      "sha256": "ed6c66023e8faf90f58dfe4486def7c1128463551434accc07c60e674b22f1d6",
-      "bytes": 314121,
-      "width": 652,
-      "height": 360,
-      "variants": [
-        "projects/publications/images/fd7acc6b6b9a/treehole-starred-saver-240.webp",
-        "projects/publications/images/3c9d182e37d7/treehole-starred-saver-320.webp",
-        "projects/publications/images/8d57163cd7f3/treehole-starred-saver-400.webp",
-        "projects/publications/images/a262f2848255/treehole-starred-saver-480.webp",
-        "projects/publications/images/613a79686b2b/treehole-starred-saver-652.webp"
-      ]
-    },
-    "projects/publications/images/3c9d182e37d7/treehole-starred-saver-320.webp": {
-      "type": "image/webp",
-      "sha256": "3c9d182e37d7ea446618821f64ccac13272b6c68b29ca06c64e4fc2ababe2fc3",
-      "bytes": 6450,
-      "width": 320,
-      "height": 177
-    },
-    "projects/publications/images/a262f2848255/treehole-starred-saver-480.webp": {
-      "type": "image/webp",
-      "sha256": "a262f2848255669a0e2d44113f59ded0453c54254af420660e687ef68b1088a8",
-      "bytes": 10858,
-      "width": 480,
-      "height": 265
-    },
-    "projects/publications/images/fd7acc6b6b9a/treehole-starred-saver-240.webp": {
-      "type": "image/webp",
-      "sha256": "fd7acc6b6b9ab00306ba3c83bc162eee57a5ad2ff1b753a7c2e3c44ce16e2342",
-      "bytes": 4434,
-      "width": 240,
-      "height": 133
-    },
-    "projects/publications/images/613a79686b2b/treehole-starred-saver-652.webp": {
-      "type": "image/webp",
-      "sha256": "613a79686b2bc0ed2a0015eb8bd5fe105080ffa90402e37922390107af98fdd7",
-      "bytes": 16230,
-      "width": 652,
-      "height": 360
-    },
-    "projects/publications/images/8d57163cd7f3/treehole-starred-saver-400.webp": {
-      "type": "image/webp",
-      "sha256": "8d57163cd7f32f1c49378c7d430ebc7e294f3fc3a5a6c3015f49d91b891c6dc3",
-      "bytes": 8756,
-      "width": 400,
-      "height": 221
     },
     "projects/publications/images/d5750a1e8ca5/xl-vla-teaser-poster.webp": {
       "type": "image/webp",
@@ -6097,55 +5445,6 @@
       "type": "image/webp",
       "sha256": "7ef98df3f95e85d607ab4b76dcc8d2b29940be1eb4c7ed1a311f151f75a19342",
       "bytes": 33046,
-      "width": 1280,
-      "height": 640
-    },
-    "posts/f2l-nonstandard/images/6bc4996bc95f/cover-80.webp": {
-      "type": "image/webp",
-      "sha256": "6bc4996bc95f6b631a08abd5c2b14c0e5e0b384c82fb2e827e009774d7b38115",
-      "bytes": 714,
-      "width": 80,
-      "height": 40
-    },
-    "posts/f2l-nonstandard/images/5271240f9080/cover-480.webp": {
-      "type": "image/webp",
-      "sha256": "5271240f9080e9389a07b8dca72fa41f1c3e6c5e02ddd764677681e440a2e6ca",
-      "bytes": 7090,
-      "width": 480,
-      "height": 240
-    },
-    "posts/f2l-nonstandard/images/1817fcabce5c/cover-320.webp": {
-      "type": "image/webp",
-      "sha256": "1817fcabce5c5d0b227a5b8aca68807a6619f830da36a28b0ad5b22d01b7e0b4",
-      "bytes": 4366,
-      "width": 320,
-      "height": 160
-    },
-    "posts/f2l-nonstandard/images/e2e27821c178/cover-960.webp": {
-      "type": "image/webp",
-      "sha256": "e2e27821c178763d403bdc247e0f7c4e76cf145957592f3a8a1963be8145fda8",
-      "bytes": 16242,
-      "width": 960,
-      "height": 480
-    },
-    "posts/f2l-nonstandard/images/4018678dce9f/cover-160.webp": {
-      "type": "image/webp",
-      "sha256": "4018678dce9fb8412c3140691073a6a7c78a8cb6c2bcbe9e8cf462518c2eb5a4",
-      "bytes": 1766,
-      "width": 160,
-      "height": 80
-    },
-    "posts/f2l-nonstandard/images/3397895b41bb/cover-640.webp": {
-      "type": "image/webp",
-      "sha256": "3397895b41bb49f4a6e4cc91fc11c44eea07b9bca639b8e0dc42f5c57789709b",
-      "bytes": 10598,
-      "width": 640,
-      "height": 320
-    },
-    "posts/f2l-nonstandard/images/b5168bfbad0c/cover-1280.webp": {
-      "type": "image/webp",
-      "sha256": "b5168bfbad0c8a8f305c3229bdc287e6de4bd61383f48215f33c6bd069cbb822",
-      "bytes": 23074,
       "width": 1280,
       "height": 640
     },
@@ -9713,6 +9012,779 @@
       "bytes": 4098,
       "width": 494,
       "height": 564
+    },
+    "posts/f2l-nonstandard/images/61fb6fbf4db6/cover.webp": {
+      "type": "image/webp",
+      "sha256": "61fb6fbf4db6c1751b32fc26d0239227f5310bf7951401e430454964bbd620c4",
+      "bytes": 52038,
+      "width": 1774,
+      "height": 887,
+      "variants": [
+        "posts/f2l-nonstandard/images/cc76bd0beb4d/cover-80.webp",
+        "posts/f2l-nonstandard/images/c6aeeb644fcd/cover-160.webp",
+        "posts/f2l-nonstandard/images/d85245a6115f/cover-320.webp",
+        "posts/f2l-nonstandard/images/e588027e1716/cover-480.webp",
+        "posts/f2l-nonstandard/images/b58f4bfd76c2/cover-640.webp",
+        "posts/f2l-nonstandard/images/7c73b2a5fbfe/cover-960.webp",
+        "posts/f2l-nonstandard/images/c2da9ea6a317/cover-1280.webp"
+      ]
+    },
+    "posts/f2l-nonstandard/images/cc76bd0beb4d/cover-80.webp": {
+      "type": "image/webp",
+      "sha256": "cc76bd0beb4dad7ac04529d7b867754866d7e90790faf3bcc58d3424fe87918d",
+      "bytes": 600,
+      "width": 80,
+      "height": 40
+    },
+    "posts/f2l-nonstandard/images/d85245a6115f/cover-320.webp": {
+      "type": "image/webp",
+      "sha256": "d85245a6115fc1ec82c88fddcb53d468d4f8a6a74ac00f07bc9b567531aaeeaf",
+      "bytes": 3310,
+      "width": 320,
+      "height": 160
+    },
+    "posts/f2l-nonstandard/images/c6aeeb644fcd/cover-160.webp": {
+      "type": "image/webp",
+      "sha256": "c6aeeb644fcdef933bbc5b909b295a90b7f51a3fd9914e8644d0316ab592db86",
+      "bytes": 1434,
+      "width": 160,
+      "height": 80
+    },
+    "posts/f2l-nonstandard/images/b58f4bfd76c2/cover-640.webp": {
+      "type": "image/webp",
+      "sha256": "b58f4bfd76c2c09dd2be922b6f3cbd855d7da103f894daa8fc01713983529ee5",
+      "bytes": 7818,
+      "width": 640,
+      "height": 320
+    },
+    "posts/f2l-nonstandard/images/e588027e1716/cover-480.webp": {
+      "type": "image/webp",
+      "sha256": "e588027e1716c8dbcfb23ebe1c4afb957df476251ca455e8d03ced0dfb67129c",
+      "bytes": 5520,
+      "width": 480,
+      "height": 240
+    },
+    "posts/f2l-nonstandard/images/7c73b2a5fbfe/cover-960.webp": {
+      "type": "image/webp",
+      "sha256": "7c73b2a5fbfe769c28315eaf1b80f5293717d3dc2edbaaa6a8d60ed8c788c461",
+      "bytes": 12678,
+      "width": 960,
+      "height": 480
+    },
+    "posts/f2l-nonstandard/images/c2da9ea6a317/cover-1280.webp": {
+      "type": "image/webp",
+      "sha256": "c2da9ea6a317941d38d43a01606bafb17df906dd5734ec6dcc2274dd6307a970",
+      "bytes": 17802,
+      "width": 1280,
+      "height": 640
+    },
+    "posts/covers/images/b1230720ea37/human-demo.webp": {
+      "type": "image/webp",
+      "sha256": "b1230720ea37b429ca63fb2079d5693c140b911529fe4cab0b4ca3fba237e8ed",
+      "bytes": 57212,
+      "width": 1774,
+      "height": 887,
+      "variants": [
+        "posts/covers/images/744a83a799f8/human-demo-80.webp",
+        "posts/covers/images/e3114691cd54/human-demo-160.webp",
+        "posts/covers/images/3372ea6c0e9d/human-demo-320.webp",
+        "posts/covers/images/ecd27bf129f2/human-demo-480.webp",
+        "posts/covers/images/cf92a036e0ec/human-demo-640.webp",
+        "posts/covers/images/5dca25405604/human-demo-960.webp",
+        "posts/covers/images/c7b6134d6e10/human-demo-1280.webp"
+      ]
+    },
+    "posts/covers/images/744a83a799f8/human-demo-80.webp": {
+      "type": "image/webp",
+      "sha256": "744a83a799f87d3c992df7899b5c16f6064e5637301a5a7ceba3d9e12dd6cecd",
+      "bytes": 432,
+      "width": 80,
+      "height": 40
+    },
+    "posts/covers/images/e3114691cd54/human-demo-160.webp": {
+      "type": "image/webp",
+      "sha256": "e3114691cd54d051dafbd2394426fe4f90b0b0559b93964043f8d36c271ac7e8",
+      "bytes": 912,
+      "width": 160,
+      "height": 80
+    },
+    "posts/covers/images/3372ea6c0e9d/human-demo-320.webp": {
+      "type": "image/webp",
+      "sha256": "3372ea6c0e9d1cc301d030262482411330434ea363be47deb9a37bf5f8714f4f",
+      "bytes": 2022,
+      "width": 320,
+      "height": 160
+    },
+    "posts/covers/images/ecd27bf129f2/human-demo-480.webp": {
+      "type": "image/webp",
+      "sha256": "ecd27bf129f24011e48d0d7f3ee4feadce8c562f30613c84a6c2536f41e6bf89",
+      "bytes": 3342,
+      "width": 480,
+      "height": 240
+    },
+    "posts/covers/images/5dca25405604/human-demo-960.webp": {
+      "type": "image/webp",
+      "sha256": "5dca25405604214a7310f728dc786b96e0313081c496bb1b74e52075e56dfa49",
+      "bytes": 8626,
+      "width": 960,
+      "height": 480
+    },
+    "posts/covers/images/c7b6134d6e10/human-demo-1280.webp": {
+      "type": "image/webp",
+      "sha256": "c7b6134d6e101f1ce5e9a96989c0fca1cdbe7e8f90098c17c262c8d19a83eb5e",
+      "bytes": 13308,
+      "width": 1280,
+      "height": 640
+    },
+    "posts/covers/images/cf92a036e0ec/human-demo-640.webp": {
+      "type": "image/webp",
+      "sha256": "cf92a036e0ec547708f66fe70d713378992f344abc801bcb372331c8c7cfa9b1",
+      "bytes": 4842,
+      "width": 640,
+      "height": 320
+    },
+    "posts/covers/images/caa29483bca5/retargeting.webp": {
+      "type": "image/webp",
+      "sha256": "caa29483bca5216e84e59e4ebd5492811f96fe9d0232d7efeafe1fd522aa3ac2",
+      "bytes": 51780,
+      "width": 1774,
+      "height": 887,
+      "variants": [
+        "posts/covers/images/1192fdd2a00c/retargeting-80.webp",
+        "posts/covers/images/05d031cc7714/retargeting-160.webp",
+        "posts/covers/images/8a81f561f662/retargeting-320.webp",
+        "posts/covers/images/2df37f0c6510/retargeting-480.webp",
+        "posts/covers/images/e08552d3fd9f/retargeting-640.webp",
+        "posts/covers/images/d345b3ede524/retargeting-960.webp",
+        "posts/covers/images/7e8f6b9c47ac/retargeting-1280.webp"
+      ]
+    },
+    "posts/covers/images/1192fdd2a00c/retargeting-80.webp": {
+      "type": "image/webp",
+      "sha256": "1192fdd2a00c64ebd742ff80ab0753caf8f0928a3cb912ca194f1f81d47743e8",
+      "bytes": 402,
+      "width": 80,
+      "height": 40
+    },
+    "posts/covers/images/2df37f0c6510/retargeting-480.webp": {
+      "type": "image/webp",
+      "sha256": "2df37f0c6510f55fd2590bdc1ad881862a4b2212b767314b6440c2e907ca1552",
+      "bytes": 3922,
+      "width": 480,
+      "height": 240
+    },
+    "posts/covers/images/e08552d3fd9f/retargeting-640.webp": {
+      "type": "image/webp",
+      "sha256": "e08552d3fd9ff20e483a80095635fe819f027c8e51f25c92784cf9fd3ac2bfa8",
+      "bytes": 5884,
+      "width": 640,
+      "height": 320
+    },
+    "posts/covers/images/05d031cc7714/retargeting-160.webp": {
+      "type": "image/webp",
+      "sha256": "05d031cc77141049580e24c8aafac5fe1aaf5c75bb1793588a142de3bffa1ae0",
+      "bytes": 942,
+      "width": 160,
+      "height": 80
+    },
+    "posts/covers/images/8a81f561f662/retargeting-320.webp": {
+      "type": "image/webp",
+      "sha256": "8a81f561f66230be95453d899f7325765dc86a7ed13887eb4a758927a16d3acf",
+      "bytes": 2320,
+      "width": 320,
+      "height": 160
+    },
+    "posts/covers/images/d345b3ede524/retargeting-960.webp": {
+      "type": "image/webp",
+      "sha256": "d345b3ede524057bbdcb97eacb93311da5269d7b978fe712efece42f074722c5",
+      "bytes": 9860,
+      "width": 960,
+      "height": 480
+    },
+    "posts/covers/images/7e8f6b9c47ac/retargeting-1280.webp": {
+      "type": "image/webp",
+      "sha256": "7e8f6b9c47ac5dd01be9a68f8502966120103dc465969eb144051b77bf41113d",
+      "bytes": 14806,
+      "width": 1280,
+      "height": 640
+    },
+    "posts/covers/images/8a9cbb40b5dd/real-world-rl.webp": {
+      "type": "image/webp",
+      "sha256": "8a9cbb40b5dd46ef2d36d2230f4df6c06814101f17ef7d948341fe8a72907fe3",
+      "bytes": 28518,
+      "width": 1774,
+      "height": 887,
+      "variants": [
+        "posts/covers/images/30a7a14e4657/real-world-rl-80.webp",
+        "posts/covers/images/19d05d3d2516/real-world-rl-160.webp",
+        "posts/covers/images/cccccd2484c9/real-world-rl-320.webp",
+        "posts/covers/images/53d4c518c687/real-world-rl-480.webp",
+        "posts/covers/images/ca6cda4e92cc/real-world-rl-640.webp",
+        "posts/covers/images/b3644607d65f/real-world-rl-960.webp",
+        "posts/covers/images/fbc835868625/real-world-rl-1280.webp"
+      ]
+    },
+    "posts/covers/images/30a7a14e4657/real-world-rl-80.webp": {
+      "type": "image/webp",
+      "sha256": "30a7a14e4657d64b6fad4eca2aecab139cefc4e242e45ebf970e214cca3aa4be",
+      "bytes": 318,
+      "width": 80,
+      "height": 40
+    },
+    "posts/covers/images/cccccd2484c9/real-world-rl-320.webp": {
+      "type": "image/webp",
+      "sha256": "cccccd2484c9e7a52dde58d11a473d85d3c702df5768b6717dc7db634220a47c",
+      "bytes": 1344,
+      "width": 320,
+      "height": 160
+    },
+    "posts/covers/images/fbc835868625/real-world-rl-1280.webp": {
+      "type": "image/webp",
+      "sha256": "fbc8358686255d048e94433a8ef0d9a63321beff4043febb35e78649b419fa39",
+      "bytes": 8370,
+      "width": 1280,
+      "height": 640
+    },
+    "posts/covers/images/ca6cda4e92cc/real-world-rl-640.webp": {
+      "type": "image/webp",
+      "sha256": "ca6cda4e92cca7d30f0a459e220d1dc1db325325117bed8d3e75a1a3018a3071",
+      "bytes": 3196,
+      "width": 640,
+      "height": 320
+    },
+    "posts/covers/images/53d4c518c687/real-world-rl-480.webp": {
+      "type": "image/webp",
+      "sha256": "53d4c518c6877a2f7e28cfca8c081d2987131f14b76bb309d4717438d3ae3508",
+      "bytes": 2202,
+      "width": 480,
+      "height": 240
+    },
+    "posts/covers/images/b3644607d65f/real-world-rl-960.webp": {
+      "type": "image/webp",
+      "sha256": "b3644607d65f231427f793573d1356e707f3b4e70c7d1282980bd49726fc85bf",
+      "bytes": 5638,
+      "width": 960,
+      "height": 480
+    },
+    "posts/covers/images/19d05d3d2516/real-world-rl-160.webp": {
+      "type": "image/webp",
+      "sha256": "19d05d3d2516e5e0252b7db156cbda22e7ad0d8d035de3d129f10526f7ff1127",
+      "bytes": 626,
+      "width": 160,
+      "height": 80
+    },
+    "projects/publications/images/5a78925d8a61/motion-matching.webp": {
+      "type": "image/webp",
+      "sha256": "5a78925d8a61525ae6f01949b1536291bbef46c651b1509dab8d1ca7f0d9ec56",
+      "bytes": 34670,
+      "width": 1774,
+      "height": 887,
+      "variants": [
+        "projects/publications/images/048ee1c18cbd/motion-matching-240.webp",
+        "projects/publications/images/b8848fba4e0e/motion-matching-320.webp",
+        "projects/publications/images/69bbce507872/motion-matching-400.webp",
+        "projects/publications/images/8952d037d3ee/motion-matching-480.webp",
+        "projects/publications/images/e608232ce8ac/motion-matching-720.webp",
+        "projects/publications/images/fb9d2c333f56/motion-matching-800.webp"
+      ]
+    },
+    "projects/publications/images/048ee1c18cbd/motion-matching-240.webp": {
+      "type": "image/webp",
+      "sha256": "048ee1c18cbd8a217befb51d32ce7dfc62a670eed61133b1a20a27f9b35ff759",
+      "bytes": 1218,
+      "width": 240,
+      "height": 120
+    },
+    "projects/publications/images/69bbce507872/motion-matching-400.webp": {
+      "type": "image/webp",
+      "sha256": "69bbce507872c960d292c22a6320e761fb37c8e62c3fde3d62da4046a9e2e823",
+      "bytes": 2298,
+      "width": 400,
+      "height": 200
+    },
+    "projects/publications/images/fb9d2c333f56/motion-matching-800.webp": {
+      "type": "image/webp",
+      "sha256": "fb9d2c333f565be853986ec68077a83696a2cc7f15c6531fb53565027efac8d7",
+      "bytes": 5580,
+      "width": 800,
+      "height": 400
+    },
+    "projects/publications/images/e608232ce8ac/motion-matching-720.webp": {
+      "type": "image/webp",
+      "sha256": "e608232ce8ac64d107650c26bef26c8e48fb14e93a1cbb4945aa2f463d83dd92",
+      "bytes": 4862,
+      "width": 720,
+      "height": 360
+    },
+    "projects/publications/images/8952d037d3ee/motion-matching-480.webp": {
+      "type": "image/webp",
+      "sha256": "8952d037d3ee3f17c6a12fe0b28dac4f8dce44b092663836fdd057fa38127edc",
+      "bytes": 2848,
+      "width": 480,
+      "height": 240
+    },
+    "projects/publications/images/b8848fba4e0e/motion-matching-320.webp": {
+      "type": "image/webp",
+      "sha256": "b8848fba4e0e65c4107e07c82bc20a4dc64b1be0187ec02ef39b82e19e565b19",
+      "bytes": 1758,
+      "width": 320,
+      "height": 160
+    },
+    "projects/publications/images/295c05a17e38/phymano.webp": {
+      "type": "image/webp",
+      "sha256": "295c05a17e387742a466668cb5e1e13f50510f3c0c7897ebcf87e6c3d608417d",
+      "bytes": 24788,
+      "width": 1774,
+      "height": 887,
+      "variants": [
+        "projects/publications/images/535c2a7a50c8/phymano-240.webp",
+        "projects/publications/images/41c0089ce2f7/phymano-320.webp",
+        "projects/publications/images/4fd8304bc4f7/phymano-400.webp",
+        "projects/publications/images/2b24e7fa0ac3/phymano-480.webp",
+        "projects/publications/images/179c239e08c8/phymano-720.webp",
+        "projects/publications/images/0fa032739f7d/phymano-800.webp"
+      ]
+    },
+    "projects/publications/images/535c2a7a50c8/phymano-240.webp": {
+      "type": "image/webp",
+      "sha256": "535c2a7a50c84bb9efcbc99c453368c102238d5bcba3302d060ec60c49679a1d",
+      "bytes": 1084,
+      "width": 240,
+      "height": 120
+    },
+    "projects/publications/images/41c0089ce2f7/phymano-320.webp": {
+      "type": "image/webp",
+      "sha256": "41c0089ce2f7644f67cbf9b609eb3542aea07a399714a675f168b1f6bb8757e5",
+      "bytes": 1440,
+      "width": 320,
+      "height": 160
+    },
+    "projects/publications/images/179c239e08c8/phymano-720.webp": {
+      "type": "image/webp",
+      "sha256": "179c239e08c8a17a6f289fe64e0b1e1d7d45ec1fd2b09513e7893f0839d6dc03",
+      "bytes": 3874,
+      "width": 720,
+      "height": 360
+    },
+    "projects/publications/images/2b24e7fa0ac3/phymano-480.webp": {
+      "type": "image/webp",
+      "sha256": "2b24e7fa0ac3e6a5312c28fd09b599d594008871ee1f54d235788d763fc5bd86",
+      "bytes": 2310,
+      "width": 480,
+      "height": 240
+    },
+    "projects/publications/images/4fd8304bc4f7/phymano-400.webp": {
+      "type": "image/webp",
+      "sha256": "4fd8304bc4f75e0a28b94d1da43c06402001a1ce4c5c9daa774a0e920ab42e64",
+      "bytes": 1858,
+      "width": 400,
+      "height": 200
+    },
+    "projects/publications/images/0fa032739f7d/phymano-800.webp": {
+      "type": "image/webp",
+      "sha256": "0fa032739f7d0d905004185c012e99eb89accc303d4d7b9eea36f4c23db26a24",
+      "bytes": 4478,
+      "width": 800,
+      "height": 400
+    },
+    "projects/publications/images/c77e2b190b6c/layout-design.webp": {
+      "type": "image/webp",
+      "sha256": "c77e2b190b6c57874674670f3dd6c90b9ce603e7066060271b62a20880e0bc36",
+      "bytes": 79284,
+      "width": 1774,
+      "height": 887,
+      "variants": [
+        "projects/publications/images/db952a725b1d/layout-design-240.webp",
+        "projects/publications/images/fc20d49a5745/layout-design-320.webp",
+        "projects/publications/images/92317b8e8c73/layout-design-400.webp",
+        "projects/publications/images/d877d51b058e/layout-design-480.webp",
+        "projects/publications/images/6f96d0b35129/layout-design-720.webp",
+        "projects/publications/images/87c479ab84c3/layout-design-800.webp"
+      ]
+    },
+    "projects/publications/images/db952a725b1d/layout-design-240.webp": {
+      "type": "image/webp",
+      "sha256": "db952a725b1da11e47610cd2633f5f517737c529f3e60a83f859af8925836d70",
+      "bytes": 1558,
+      "width": 240,
+      "height": 120
+    },
+    "projects/publications/images/fc20d49a5745/layout-design-320.webp": {
+      "type": "image/webp",
+      "sha256": "fc20d49a57450cec57e9546f446283bd1b0ff6c10dcaffedb8cffb74f17c9f2b",
+      "bytes": 2200,
+      "width": 320,
+      "height": 160
+    },
+    "projects/publications/images/d877d51b058e/layout-design-480.webp": {
+      "type": "image/webp",
+      "sha256": "d877d51b058e833ff02360b2ee7f9a6cecc8597ae712bec096166eabf018a5de",
+      "bytes": 3842,
+      "width": 480,
+      "height": 240
+    },
+    "projects/publications/images/87c479ab84c3/layout-design-800.webp": {
+      "type": "image/webp",
+      "sha256": "87c479ab84c39dec77b15e5fb905f8aa27278c29f1c8b1409a0bc7e203bbc247",
+      "bytes": 8154,
+      "width": 800,
+      "height": 400
+    },
+    "projects/publications/images/6f96d0b35129/layout-design-720.webp": {
+      "type": "image/webp",
+      "sha256": "6f96d0b35129b8e74c4b3a97e7412c0e8a8c82cf68600bf40f3d60c8f7bf871d",
+      "bytes": 6916,
+      "width": 720,
+      "height": 360
+    },
+    "projects/publications/images/92317b8e8c73/layout-design-400.webp": {
+      "type": "image/webp",
+      "sha256": "92317b8e8c73515f6eff2cda60d90e806117307769b64f07e1e0fcfa7e5c6fc3",
+      "bytes": 3024,
+      "width": 400,
+      "height": 200
+    },
+    "projects/publications/images/833eb5d647ec/course-review.webp": {
+      "type": "image/webp",
+      "sha256": "833eb5d647ec61c0c12c5eee76bd97c1355daa3a31577637d51074ca0465d3df",
+      "bytes": 114666,
+      "width": 1774,
+      "height": 887,
+      "variants": [
+        "projects/publications/images/e0b063b06114/course-review-240.webp",
+        "projects/publications/images/961c6034aa37/course-review-320.webp",
+        "projects/publications/images/872c71fecb8b/course-review-400.webp",
+        "projects/publications/images/9c4d5983dddc/course-review-480.webp",
+        "projects/publications/images/f56f3cfedf3a/course-review-720.webp",
+        "projects/publications/images/0aaaea4e8edc/course-review-800.webp"
+      ]
+    },
+    "projects/publications/images/e0b063b06114/course-review-240.webp": {
+      "type": "image/webp",
+      "sha256": "e0b063b061140232046b7838fc4b8561c65332372279f001019fa0306d8ca10d",
+      "bytes": 1636,
+      "width": 240,
+      "height": 120
+    },
+    "projects/publications/images/872c71fecb8b/course-review-400.webp": {
+      "type": "image/webp",
+      "sha256": "872c71fecb8b2a82e72bbd1f3b241c84d813b7dcf1e3873538d89413321a1401",
+      "bytes": 3280,
+      "width": 400,
+      "height": 200
+    },
+    "projects/publications/images/f56f3cfedf3a/course-review-720.webp": {
+      "type": "image/webp",
+      "sha256": "f56f3cfedf3ae8abf6885bac3aacaa7bf68a263d32341c1932917783862fd6df",
+      "bytes": 7972,
+      "width": 720,
+      "height": 360
+    },
+    "projects/publications/images/9c4d5983dddc/course-review-480.webp": {
+      "type": "image/webp",
+      "sha256": "9c4d5983dddc0d9f40b3890dd8b2071175e60a0c8ffe48e5783366c69441538a",
+      "bytes": 4244,
+      "width": 480,
+      "height": 240
+    },
+    "projects/publications/images/961c6034aa37/course-review-320.webp": {
+      "type": "image/webp",
+      "sha256": "961c6034aa3789a42b8e6f06b4be46b05dce64ff20d5ac3957203c1d79c99e6c",
+      "bytes": 2430,
+      "width": 320,
+      "height": 160
+    },
+    "projects/publications/images/0aaaea4e8edc/course-review-800.webp": {
+      "type": "image/webp",
+      "sha256": "0aaaea4e8edc6d1fef734ebdfc17486a0539bb339129dd3730b7c4c5486e5cef",
+      "bytes": 9424,
+      "width": 800,
+      "height": 400
+    },
+    "projects/publications/images/813ddebf8910/treehole-starred-saver.webp": {
+      "type": "image/webp",
+      "sha256": "813ddebf8910a5d99046e2c27d77c42db07f0dfe4138674acfe491b253073e51",
+      "bytes": 100722,
+      "width": 1774,
+      "height": 887,
+      "variants": [
+        "projects/publications/images/970eeddc5c00/treehole-starred-saver-240.webp",
+        "projects/publications/images/fb88654ab9df/treehole-starred-saver-320.webp",
+        "projects/publications/images/fb35719890df/treehole-starred-saver-400.webp",
+        "projects/publications/images/c6262d54cb86/treehole-starred-saver-480.webp",
+        "projects/publications/images/ad2833cd8249/treehole-starred-saver-720.webp",
+        "projects/publications/images/b281a326eb5d/treehole-starred-saver-800.webp"
+      ]
+    },
+    "projects/publications/images/970eeddc5c00/treehole-starred-saver-240.webp": {
+      "type": "image/webp",
+      "sha256": "970eeddc5c0068dc95ce217bb3f78b9a3096e8de40c5c8cc475301927a04d8b2",
+      "bytes": 1982,
+      "width": 240,
+      "height": 120
+    },
+    "projects/publications/images/c6262d54cb86/treehole-starred-saver-480.webp": {
+      "type": "image/webp",
+      "sha256": "c6262d54cb86e14f05bd9be8bdb3c0a8cad6f84480764a341fcca6da6152042a",
+      "bytes": 5918,
+      "width": 480,
+      "height": 240
+    },
+    "projects/publications/images/fb88654ab9df/treehole-starred-saver-320.webp": {
+      "type": "image/webp",
+      "sha256": "fb88654ab9df681a004f202414cd7494e84b766e79f27e6be4a094653df31e26",
+      "bytes": 3130,
+      "width": 320,
+      "height": 160
+    },
+    "projects/publications/images/b281a326eb5d/treehole-starred-saver-800.webp": {
+      "type": "image/webp",
+      "sha256": "b281a326eb5d58237e56e7456a5b981cf29a52f3c8e8a37af949d7774ddd040c",
+      "bytes": 14142,
+      "width": 800,
+      "height": 400
+    },
+    "projects/publications/images/ad2833cd8249/treehole-starred-saver-720.webp": {
+      "type": "image/webp",
+      "sha256": "ad2833cd8249d91dc25046300b064b1a22a705178da67a76994f35d7d801addf",
+      "bytes": 11742,
+      "width": 720,
+      "height": 360
+    },
+    "projects/publications/images/fb35719890df/treehole-starred-saver-400.webp": {
+      "type": "image/webp",
+      "sha256": "fb35719890dff87bf0123785e5a9c46b3acc7820d454f643f20bf8e7f1eb1f18",
+      "bytes": 4464,
+      "width": 400,
+      "height": 200
+    },
+    "projects/publications/images/d9a6385f8e89/thesis-template.webp": {
+      "type": "image/webp",
+      "sha256": "d9a6385f8e895b1f156020efded0092add2094f3a2eb56661bb329d226af3866",
+      "bytes": 75474,
+      "width": 1774,
+      "height": 887,
+      "variants": [
+        "projects/publications/images/1f0ec5c34c9d/thesis-template-240.webp",
+        "projects/publications/images/b83e0ac69a8f/thesis-template-320.webp",
+        "projects/publications/images/d2c847220be1/thesis-template-400.webp",
+        "projects/publications/images/130285078ae5/thesis-template-480.webp",
+        "projects/publications/images/e6919393750f/thesis-template-720.webp",
+        "projects/publications/images/496ddf72347e/thesis-template-800.webp"
+      ]
+    },
+    "projects/publications/images/1f0ec5c34c9d/thesis-template-240.webp": {
+      "type": "image/webp",
+      "sha256": "1f0ec5c34c9d49dc294fb54d411ba26869064e0973084710cbb001563090080c",
+      "bytes": 812,
+      "width": 240,
+      "height": 120
+    },
+    "projects/publications/images/496ddf72347e/thesis-template-800.webp": {
+      "type": "image/webp",
+      "sha256": "496ddf72347e45f2c78c0dbefb3d4435d0dec161bf19fddadf3e0283c13c99cb",
+      "bytes": 4128,
+      "width": 800,
+      "height": 400
+    },
+    "projects/publications/images/d2c847220be1/thesis-template-400.webp": {
+      "type": "image/webp",
+      "sha256": "d2c847220be108baac3635f70a9255f789c7bfe2f38a67489da0e694094b949f",
+      "bytes": 1426,
+      "width": 400,
+      "height": 200
+    },
+    "projects/publications/images/e6919393750f/thesis-template-720.webp": {
+      "type": "image/webp",
+      "sha256": "e6919393750f3caf2a1813f5ddd93dfbdf2d88623dd7000bc40cdc3e9e976522",
+      "bytes": 3444,
+      "width": 720,
+      "height": 360
+    },
+    "projects/publications/images/b83e0ac69a8f/thesis-template-320.webp": {
+      "type": "image/webp",
+      "sha256": "b83e0ac69a8f337018bb1a2e0279f4e2f328057682a89fd024c3b8b3655ca0d7",
+      "bytes": 1056,
+      "width": 320,
+      "height": 160
+    },
+    "projects/publications/images/130285078ae5/thesis-template-480.webp": {
+      "type": "image/webp",
+      "sha256": "130285078ae5feb8696c3d4d01aad79b5bc7bfe2996e5fe4d1e378dd13df475e",
+      "bytes": 1876,
+      "width": 480,
+      "height": 240
+    },
+    "projects/publications/images/92358bafe21a/idv.webp": {
+      "type": "image/webp",
+      "sha256": "92358bafe21ab3fdb6a88c497488aa98b707d58c6c6eabe588895de3b46097ed",
+      "bytes": 62916,
+      "width": 1774,
+      "height": 887,
+      "variants": [
+        "projects/publications/images/6abb485ced59/idv-240.webp",
+        "projects/publications/images/e2bf4f79700c/idv-320.webp",
+        "projects/publications/images/7b093df6c360/idv-400.webp",
+        "projects/publications/images/61c5c50fa78f/idv-480.webp",
+        "projects/publications/images/b8ebef649809/idv-720.webp",
+        "projects/publications/images/c34f3d77a49f/idv-800.webp"
+      ]
+    },
+    "projects/publications/images/6abb485ced59/idv-240.webp": {
+      "type": "image/webp",
+      "sha256": "6abb485ced59e8345a7c3ae9d93543b12f3eb3d521b487213f9eaa0969bf4637",
+      "bytes": 2050,
+      "width": 240,
+      "height": 120
+    },
+    "projects/publications/images/b8ebef649809/idv-720.webp": {
+      "type": "image/webp",
+      "sha256": "b8ebef649809742058e64961229fdc163e8fc923133a944ae4d83a066505ccb4",
+      "bytes": 9724,
+      "width": 720,
+      "height": 360
+    },
+    "projects/publications/images/e2bf4f79700c/idv-320.webp": {
+      "type": "image/webp",
+      "sha256": "e2bf4f79700c158dcf9560f48683b49e8c5a78cebe9185579acc54deea310fa5",
+      "bytes": 3102,
+      "width": 320,
+      "height": 160
+    },
+    "projects/publications/images/7b093df6c360/idv-400.webp": {
+      "type": "image/webp",
+      "sha256": "7b093df6c3602c59397699eaded2eeb73902bf7262ec47eda894ad85177ccb5a",
+      "bytes": 4128,
+      "width": 400,
+      "height": 200
+    },
+    "projects/publications/images/61c5c50fa78f/idv-480.webp": {
+      "type": "image/webp",
+      "sha256": "61c5c50fa78fce076c9a391871df2c5059e5b47a073fa363986ade66d293dfda",
+      "bytes": 5334,
+      "width": 480,
+      "height": 240
+    },
+    "projects/publications/images/c34f3d77a49f/idv-800.webp": {
+      "type": "image/webp",
+      "sha256": "c34f3d77a49f7b570c43eea740c1ff69ae95ddb86084cc5b3b479e9526fb5db9",
+      "bytes": 11220,
+      "width": 800,
+      "height": 400
+    },
+    "projects/publications/images/bab2238d80a6/course2note.webp": {
+      "type": "image/webp",
+      "sha256": "bab2238d80a686720c101060a4f7e51468e23d7fd5a55b717410062cf43767be",
+      "bytes": 76730,
+      "width": 1774,
+      "height": 887,
+      "variants": [
+        "projects/publications/images/7941ff862a73/course2note-240.webp",
+        "projects/publications/images/30f5715cee96/course2note-320.webp",
+        "projects/publications/images/d2dd9e6d86fc/course2note-400.webp",
+        "projects/publications/images/0a96a6a815f0/course2note-480.webp",
+        "projects/publications/images/59a5c0924990/course2note-720.webp",
+        "projects/publications/images/39f82e5be4bd/course2note-800.webp"
+      ]
+    },
+    "projects/publications/images/7941ff862a73/course2note-240.webp": {
+      "type": "image/webp",
+      "sha256": "7941ff862a7366a93c16855fdb7c6b842550eed11d10994f4253fbb9a34306db",
+      "bytes": 1300,
+      "width": 240,
+      "height": 120
+    },
+    "projects/publications/images/d2dd9e6d86fc/course2note-400.webp": {
+      "type": "image/webp",
+      "sha256": "d2dd9e6d86fc23726172768e4f19e67f84211c926f6ec14b276346cc3626c799",
+      "bytes": 2742,
+      "width": 400,
+      "height": 200
+    },
+    "projects/publications/images/39f82e5be4bd/course2note-800.webp": {
+      "type": "image/webp",
+      "sha256": "39f82e5be4bd3153906413fabafd495082be9232183e770ed9280655b8d569fa",
+      "bytes": 8576,
+      "width": 800,
+      "height": 400
+    },
+    "projects/publications/images/59a5c0924990/course2note-720.webp": {
+      "type": "image/webp",
+      "sha256": "59a5c092499086ce3eee2c7137da6ed4da9f982a849980e4631639eb0a7265dc",
+      "bytes": 7020,
+      "width": 720,
+      "height": 360
+    },
+    "projects/publications/images/0a96a6a815f0/course2note-480.webp": {
+      "type": "image/webp",
+      "sha256": "0a96a6a815f02d1e7f1641a487ea0c42eb742b1c0e00419395986434037eefbd",
+      "bytes": 3714,
+      "width": 480,
+      "height": 240
+    },
+    "projects/publications/images/30f5715cee96/course2note-320.webp": {
+      "type": "image/webp",
+      "sha256": "30f5715cee9614eea455f8706d1ab89370910df6473618551a27a50b60b77f22",
+      "bytes": 1946,
+      "width": 320,
+      "height": 160
+    },
+    "projects/publications/images/a716e51102b9/my-website.webp": {
+      "type": "image/webp",
+      "sha256": "a716e51102b9786bb9aa29f5dc9210218db6b528ea2ad3d6ef1384859e1933a1",
+      "bytes": 46458,
+      "width": 1774,
+      "height": 887,
+      "variants": [
+        "projects/publications/images/c6fb63e4fdc0/my-website-240.webp",
+        "projects/publications/images/fb59eade3019/my-website-320.webp",
+        "projects/publications/images/fb5ef5018b6c/my-website-400.webp",
+        "projects/publications/images/cd23903fc68d/my-website-480.webp",
+        "projects/publications/images/9b4406e781bf/my-website-720.webp",
+        "projects/publications/images/bbb33c490850/my-website-800.webp"
+      ]
+    },
+    "projects/publications/images/c6fb63e4fdc0/my-website-240.webp": {
+      "type": "image/webp",
+      "sha256": "c6fb63e4fdc045c20ca8e0aabb0fb3eafb4ca04890da595e4734512281074459",
+      "bytes": 1598,
+      "width": 240,
+      "height": 120
+    },
+    "projects/publications/images/fb5ef5018b6c/my-website-400.webp": {
+      "type": "image/webp",
+      "sha256": "fb5ef5018b6c8781aff52be04e2b377d3a83738c93a04ac7c43fef0140501c22",
+      "bytes": 3142,
+      "width": 400,
+      "height": 200
+    },
+    "projects/publications/images/9b4406e781bf/my-website-720.webp": {
+      "type": "image/webp",
+      "sha256": "9b4406e781bfe1358706ea5bcec2c84d944b01252589bfe497c3392f4e105854",
+      "bytes": 7230,
+      "width": 720,
+      "height": 360
+    },
+    "projects/publications/images/bbb33c490850/my-website-800.webp": {
+      "type": "image/webp",
+      "sha256": "bbb33c490850bdc4c1255c933e8f37bc9e2ad6d4f2f02e0d1192785145358883",
+      "bytes": 8322,
+      "width": 800,
+      "height": 400
+    },
+    "projects/publications/images/fb59eade3019/my-website-320.webp": {
+      "type": "image/webp",
+      "sha256": "fb59eade30191ca8a87d2934874dd46921548e9552504d557d2219c0973eda6f",
+      "bytes": 2304,
+      "width": 320,
+      "height": 160
+    },
+    "projects/publications/images/cd23903fc68d/my-website-480.webp": {
+      "type": "image/webp",
+      "sha256": "cd23903fc68d1f981cfa2081d5412d2ff77abdb7043d3a4d044be9cb2423f57e",
+      "bytes": 4088,
+      "width": 480,
+      "height": 240
     }
   }
 }
