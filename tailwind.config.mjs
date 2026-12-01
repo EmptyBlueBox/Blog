@@ -5,15 +5,22 @@ const fgMuted = 'hsl(var(--muted-foreground) / var(--tw-text-opacity, 1))'
 const primary = 'hsl(var(--primary))'
 
 const typographyConfig = ({ theme }) => ({
-  pure: {
+  DEFAULT: {
     css: {
       a: {
-        transition: 'color 150ms',
+        fontWeight: 'inherit',
+        textDecoration: 'underline 1px hsl(var(--muted-foreground) / 0.4)',
+        textUnderlineOffset: '4px',
+        transition: 'color 150ms, text-decoration-color 150ms',
         '&:hover': {
-          color: primary
+          color: primary,
+          textDecorationColor: 'currentColor'
         }
-      },
-
+      }
+    }
+  },
+  pure: {
+    css: {
       'h2, h3, h4, h5, h6, h7': {
         '& > a': {
           marginInlineStart: '0.75rem',

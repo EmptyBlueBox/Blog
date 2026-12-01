@@ -17,7 +17,7 @@ const { stats } = Astro.props as { stats: SubstatsItem[] }
   {
     stats.map(({ link, platform, icon, text, id, count }) => (
       <a
-        class='group text-muted-foreground hover:text-primary no-underline'
+        class='group text-muted-foreground hover:text-primary font-medium no-underline'
         href={link}
         target='_blank'
         rel='noopener noreferrer'
