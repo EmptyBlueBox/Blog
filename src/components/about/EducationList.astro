@@ -1,0 +1,33 @@
+---
+import { education } from '@/data/education'
+
+import CDNImage from '@/components/CDNImage.astro'
+---
+
+<div class='not-prose flex flex-col'>
+  {
+    education.map(({ school, href, degree, location, date, logo }) => (
+      <article class='border-border/70 grid grid-cols-[4rem_1fr] items-center gap-3 border-t py-5 first:border-t-0 md:grid-cols-[minmax(180px,min(240px,25%))_1fr] md:gap-5'>
+        <CDNImage
+          asset={logo}
+          sizes='(min-width: 768px) 96px, 64px'
+          alt=''
+          class='m-0 block size-16 rounded-full bg-white md:size-24 md:justify-self-center dark:brightness-90'
+        />
+        <div class='min-w-0'>
+          <h3 class='text-foreground my-0 text-base leading-snug font-semibold sm:text-lg'>
+            <a {href} class='link-hover' target='_blank' rel='noopener noreferrer'>
+              {school}
+            </a>
+          </h3>
+          <p class='text-muted-foreground mt-1 mb-0 text-sm leading-6'>{degree}</p>
+          <p class='text-muted-foreground mt-1 mb-0 flex flex-col gap-x-2 text-sm leading-6 italic sm:flex-row'>
+            <span>{location}</span>
+            <span class='hidden opacity-45 sm:inline'>·</span>
+            <span>{date}</span>
+          </p>
+        </div>
+      </article>
+    ))
+  }
+</div>

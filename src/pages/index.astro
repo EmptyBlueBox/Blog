@@ -3,16 +3,15 @@ import { selectedPublications } from '@/data/publications'
 import { socialLinks } from '@/data/social_links'
 import PageLayout from '@/layouts/BaseLayout.astro'
 
+import EducationList from '@/components/about/EducationList.astro'
 import SocialLinksRow from '@/components/about/SocialLinksRow.astro'
 import CDNImage from '@/components/CDNImage.astro'
 import Section from '@/components/home/Section.astro'
 import PublicationEntry from '@/components/projects/PublicationEntry.astro'
-import { Button, Card, Label } from '@/components/user'
+import { Button, Label } from '@/components/user'
 import { siteConfig } from '@/site-config'
 
 const avatarMain = 'site/about/profile-01.jpeg'
-const pkuImage = 'site/homepage/pku-360.png'
-const ucsdImage = 'site/homepage/ucsd-360.png'
 ---
 
 <PageLayout meta={{ title: siteConfig.title }} tinted>
@@ -78,24 +77,7 @@ const ucsdImage = 'site/homepage/ucsd-360.png'
     </Section>
 
     <Section title='Education' title_position='top'>
-      <Card
-        as='a'
-        heading='University of California San Diego'
-        subheading='M.S. in Computer Science'
-        location='San Diego, United States'
-        date='Sep 2025 - Dec 2026'
-        href='https://cse.ucsd.edu'
-        image={ucsdImage}
-      />
-      <Card
-        as='a'
-        heading='Peking University'
-        subheading='B.S. in Computer Science and Technology'
-        location='Beijing, China'
-        date='Sep 2021 - Jun 2025'
-        href='https://english.pku.edu.cn/'
-        image={pkuImage}
-      />
+      <EducationList />
     </Section>
   </div>
 </PageLayout>
