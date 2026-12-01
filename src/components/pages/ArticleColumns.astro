@@ -1,0 +1,30 @@
+---
+import type { MarkdownHeading } from 'astro'
+
+import MobileTOC from '@/components/pages/MobileTOC.astro'
+import TOC from '@/components/pages/TOC.astro'
+
+interface Props {
+  headings?: MarkdownHeading[]
+  width?: string
+}
+
+const { headings = [], width = 'max-w-measure' } = Astro.props
+---
+
+<div class='w-full'>
+  <div class='mt-6 w-full items-start justify-between gap-x-10 md:flex'>
+    {
+      !!headings.length && (
+        <TOC
+          class='top-24 z-10 min-w-40 basis-68 max-md:hidden md:sticky md:order-2 lg:shrink-0'
+          {headings}
+        />
+      )
+    }
+    <article class:list={['mx-auto min-w-0 grow md:not-only:mx-0', width]}>
+      <slot />
+    </article>
+  </div>
+  {!!headings.length && <MobileTOC {headings} />}
+</div>

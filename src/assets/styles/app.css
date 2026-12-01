@@ -1,6 +1,10 @@
 @config '../../../tailwind.config.mjs';
 @import 'tailwindcss';
 
+@theme {
+  --container-measure: 42.5rem;
+}
+
 @layer base {
   :root {
     --background: 210 33% 99%;

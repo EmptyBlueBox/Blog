@@ -3,9 +3,8 @@ import type { MarkdownHeading } from 'astro'
 import PageLayout from '@/layouts/BaseLayout.astro'
 import type { SiteMeta } from '@/types'
 
-import MobileTOC from '@/components/pages/MobileTOC.astro'
+import ArticleColumns from '@/components/pages/ArticleColumns.astro'
 import PageInfo from '@/components/pages/PageInfo.astro'
-import TOC from '@/components/pages/TOC.astro'
 import { cn } from '@/utils'
 import { integrationConfig } from '@/site-config'
 
@@ -14,6 +13,7 @@ interface Props {
   tinted?: boolean
   meta?: Partial<SiteMeta>
   headings?: MarkdownHeading[]
+  width?: string
   info?:
     | string
     | {
@@ -22,46 +22,37 @@ interface Props {
       }
 }
 
-const { title, meta, headings, info, ...props } = Astro.props
-const has_toc = !!headings?.length
+const {
+  title,
+  meta,
+  headings,
+  width = headings ? undefined : 'max-w-none',
+  info,
+  ...props
+} = Astro.props
 ---
 
 <PageLayout meta={{ title, ...meta }} {...props}>
-  <div class='w-full'>
-    <div class='mt-6 w-full items-start gap-x-10 sm:mt-8 md:flex'>
+  <ArticleColumns {headings} {width}>
+    <div id='content-header' class='w-full'>
+      <h1 class='text-2xl font-medium sm:mb-2 sm:text-3xl'>
+        {title}
+      </h1>
       {
-        has_toc && (
-          <TOC
-            class='top-24 z-10 min-w-40 basis-60 max-md:hidden md:sticky md:order-2'
-            {headings}
+        info && (
+          <PageInfo
+            path={typeof info === 'string' ? info : info.slug}
+            hideComment={typeof info === 'object' && info.hideComment ? info.hideComment : false}
+            class='italic'
           />
         )
       }
-      <article class='min-w-0 grow'>
-        <div id='content-header' class='w-full'>
-          <h1 class='text-2xl font-medium sm:mb-2 sm:text-3xl'>
-            {title}
-          </h1>
-          {
-            info && (
-              <PageInfo
-                path={typeof info === 'string' ? info : info.slug}
-                hideComment={
-                  typeof info === 'object' && info.hideComment ? info.hideComment : false
-                }
-                class='italic'
-              />
-            )
-          }
-        </div>
-        <div id='content' class={cn('mt-8 w-full max-w-none', integrationConfig.typography.class)}>
-          <slot />
-        </div>
-        <div class='text-muted-foreground mt-8 w-full'>
-          <slot name='bottom' />
-        </div>
-      </article>
     </div>
-    {has_toc && <MobileTOC headings={headings} />}
-  </div>
+    <div id='content' class={cn('mt-8 w-full max-w-none', integrationConfig.typography.class)}>
+      <slot />
+    </div>
+    <div class='text-muted-foreground mt-8 w-full'>
+      <slot name='bottom' />
+    </div>
+  </ArticleColumns>
 </PageLayout>

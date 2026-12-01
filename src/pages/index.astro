@@ -1,5 +1,5 @@
 ---
-import { publicationsData } from '@/data/publications'
+import { selectedPublications } from '@/data/publications'
 import { socialLinks } from '@/data/social_links'
 import PageLayout from '@/layouts/BaseLayout.astro'
 
@@ -13,12 +13,10 @@ import { siteConfig } from '@/site-config'
 const avatarMain = 'site/about/profile-01.jpeg'
 const pkuImage = 'site/homepage/pku-360.png'
 const ucsdImage = 'site/homepage/ucsd-360.png'
-
-const selectedPublications = publicationsData.filter((publication) => publication.selected)
 ---
 
 <PageLayout meta={{ title: siteConfig.title }} tinted>
-  <div class='flex w-full flex-col gap-y-10'>
+  <div class='mx-auto flex w-full max-w-3xl flex-col gap-y-10'>
     <section class='flex flex-col items-center gap-y-8'>
       <div
         class='mx-auto grid w-fit max-w-full grid-cols-1 items-center justify-items-center gap-6 text-center sm:grid-cols-[10rem_auto] sm:justify-items-start sm:text-left'

@@ -14,7 +14,7 @@ body.fingr-page {
   --regrasp: #9c83c5;
   --place: #5da8a2;
   --observe: #c0c6ce;
-  width: min(1200px, calc(100% - 32px));
+  width: min(960px, calc(100% - 32px));
   margin: 0 auto;
   padding: 64px 0 72px;
   font-size: 16px;
@@ -94,10 +94,11 @@ body.fingr-page {
   margin-top: 52px;
   scroll-margin-top: 24px;
 }
+#fingr :is(h2, h3) {
+  text-align: center;
+}
 #fingr h2 {
   margin: 0 0 18px;
-  border-bottom: 1px solid var(--line);
-  padding-bottom: 6px;
   font-size: 1.65rem;
   font-weight: 700;
   letter-spacing: 0;
@@ -110,6 +111,12 @@ body.fingr-page {
 }
 #fingr p {
   margin: 0 0 16px;
+}
+#fingr :is(section > p:not([class]), .figure-caption) {
+  max-width: var(--container-measure);
+  margin-inline: auto;
+  font-size: 17px;
+  line-height: 28px;
 }
 #fingr .main-video {
   display: block;

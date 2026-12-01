@@ -10,8 +10,7 @@ import AnimatedSignature from '@/components/blog/AnimatedSignature.astro'
 import Copyright from '@/components/blog/Copyright.astro'
 import BlogHero from '@/components/blog/Hero.astro'
 import MermaidFixed from '@/components/MermaidFixed.astro'
-import MobileTOC from '@/components/pages/MobileTOC.astro'
-import TOC from '@/components/pages/TOC.astro'
+import ArticleColumns from '@/components/pages/ArticleColumns.astro'
 import { cn } from '@/utils'
 import { integrationConfig, siteConfig } from '@/site-config'
 
@@ -112,39 +111,26 @@ const articleStructuredData = [
   pageviewPath={commentPath}
 >
   {hasMath && <link rel='stylesheet' href={katexCss} />}
-  <div class='w-full'>
-    <div class='mt-6 w-full items-start gap-x-10 md:flex'>
-      {
-        !!headings.length && (
-          <TOC
-            class='top-24 z-10 min-w-40 basis-60 max-md:hidden md:sticky md:order-2 lg:shrink-0'
-            {headings}
-          />
-        )
-      }
-      <article class='min-w-0 grow'>
-        <div id='content-header' class='w-full max-w-3xl'>
-          <BlogHero content={post} translations={translations} {commentPath} />
-        </div>
-        <div
-          id='content'
-          class={cn(
-            'mt-8 w-full max-w-3xl [&_:not(pre)>code]:border [&_:not(pre)>code]:border-border [&_:not(pre)>code]:rounded-md [&_:not(pre)>code]:px-1.5 [&_:not(pre)>code]:py-0.5 [&_:not(pre)>code]:bg-muted [&_:not(pre)>code]:text-primary [&_:not(pre)>code]:font-normal [&_:not(pre)>code::before]:hidden [&_:not(pre)>code::after]:hidden',
-            integrationConfig.typography.class
-          )}
-        >
-          <slot />
-          <AnimatedSignature />
-        </div>
-        <div class='text-muted-foreground mt-16 w-full max-w-3xl'>
-          <Copyright content={post} />
-          {!post.data.draft && <Comment class='mt-3 sm:mt-6' path={commentPath} />}
-          <slot name='bottom' />
-        </div>
-      </article>
+  <ArticleColumns {headings}>
+    <div id='content-header' class='w-full'>
+      <BlogHero content={post} translations={translations} {commentPath} />
     </div>
-    {!!headings.length && <MobileTOC headings={headings} />}
-  </div>
+    <div
+      id='content'
+      class={cn(
+        'mt-8 w-full max-w-none text-[17px]/7 [&_:not(pre)>code]:border [&_:not(pre)>code]:border-border [&_:not(pre)>code]:rounded-md [&_:not(pre)>code]:px-1.5 [&_:not(pre)>code]:py-0.5 [&_:not(pre)>code]:bg-muted [&_:not(pre)>code]:text-primary [&_:not(pre)>code]:font-normal [&_:not(pre)>code::before]:hidden [&_:not(pre)>code::after]:hidden',
+        integrationConfig.typography.class
+      )}
+    >
+      <slot />
+      <AnimatedSignature />
+    </div>
+    <div class='text-muted-foreground mt-16 w-full'>
+      <Copyright content={post} />
+      {!post.data.draft && <Comment class='mt-3 sm:mt-6' path={commentPath} />}
+      <slot name='bottom' />
+    </div>
+  </ArticleColumns>
   {integrationConfig.mediumZoom.enable && <MediumZoom />}
   {has_mermaid && <MermaidFixed />}
 </PageLayout>

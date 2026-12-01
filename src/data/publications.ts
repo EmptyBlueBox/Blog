@@ -196,3 +196,5 @@ export const publicationsData = [
 }`
   }
 ]
+
+export const selectedPublications = publicationsData.filter((publication) => publication.selected)

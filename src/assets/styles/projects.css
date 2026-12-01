@@ -16,7 +16,7 @@
 }
 
 :where(.contrack-body, .dextercap-body) .page {
-  width: min(1200px, calc(100% - 32px));
+  width: min(960px, calc(100% - 32px));
   margin: 0 auto;
   padding: 64px 0 72px;
   font-size: 16px;
@@ -69,10 +69,12 @@
   scroll-margin-top: 24px;
 }
 
+:where(.contrack-body, .dextercap-body) :is(h2, h3, h4) {
+  text-align: center;
+}
+
 :where(.contrack-body, .dextercap-body) h2 {
   margin: 0 0 18px;
-  border-bottom: 1px solid var(--project-line);
-  padding-bottom: 6px;
   font-size: 1.65rem;
   font-weight: 700;
   letter-spacing: 0;
@@ -80,6 +82,13 @@
 
 :where(.contrack-body, .dextercap-body) p {
   margin: 0 0 16px;
+}
+
+:where(.contrack-body, .dextercap-body) :is(section > p:not([class]), .overview-list) {
+  max-width: var(--container-measure);
+  margin-inline: auto;
+  font-size: 17px;
+  line-height: 28px;
 }
 
 :where(.contrack-body, .dextercap-body) video {

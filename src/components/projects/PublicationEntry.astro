@@ -135,7 +135,12 @@ const has_media = !!(videoSrc || imageAsset)
         className
       )}
     >
-      <div class={cn('grid gap-4 md:gap-5', has_media && 'md:grid-cols-[minmax(180px,240px)_1fr]')}>
+      <div
+        class={cn(
+          'grid gap-4 md:gap-5',
+          has_media && 'md:grid-cols-[minmax(180px,min(240px,25%))_1fr]'
+        )}
+      >
         {has_media && (
           <div class='publication-entry__paper_media border-border/60 bg-muted flex aspect-video items-center justify-center overflow-hidden rounded-lg border dark:brightness-90'>
             {videoSrc ? (
