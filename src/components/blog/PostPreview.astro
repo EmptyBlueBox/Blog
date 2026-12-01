@@ -20,7 +20,7 @@ const language_labels: string[] = (languages ?? [data.language.slice(0, 2)]).map
   (language: string) => language.toUpperCase()
 )
 
-const { remarkPluginFrontmatter } = await render(post)
+const minutesRead = detailed && (await render(post)).remarkPluginFrontmatter.minutesRead
 ---
 
 <li
@@ -92,7 +92,7 @@ const { remarkPluginFrontmatter } = await render(post)
                 <svg class='size-4'>
                   <use href='/icons/ui.svg#mingcute-time-line' />
                 </svg>
-                {remarkPluginFrontmatter.minutesRead}
+                {minutesRead}
               </span>
             </div>
           </>
