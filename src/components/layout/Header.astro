@@ -95,8 +95,7 @@ const menuLinks = [
         <div
           class='flex items-center gap-x-1 transition-[margin] group-[.not-top]:me-3 sm:group-[.not-top]:me-5'
         >
-          <button id='toggleDarkMode' type='button' class='icon-button'>
-            <span class='sr-only'>Dark Theme</span>
+          <button id='toggleDarkMode' type='button' class='icon-button' aria-label='Theme'>
             <svg class='system size-5'>
               <use href='/icons/header.svg#ph-desktop'></use>
             </svg>
@@ -127,22 +126,18 @@ const menuLinks = [
 
 <script is:inline data-astro-rerun>
   {
-    const toggleDarkModeElement = document.getElementById('toggleDarkMode')
-    if (toggleDarkModeElement) {
-      toggleDarkModeElement.dataset.theme = localStorage.getItem('theme') || 'system'
-    }
+    const button = document.getElementById('toggleDarkMode')
+    button.dataset.theme = localStorage.getItem('theme') || 'system'
+    button.ariaLabel = `Theme: ${button.dataset.theme}`
   }
 </script>
 <script>
-  import { setTheme } from '@/utils/theme'
   import { showToast } from '@/utils/toast'
+
+  const themes = ['system', 'dark', 'light']
 
   class Header extends HTMLElement {
     abort?: AbortController
-
-    constructor() {
-      super()
-    }
 
     connectedCallback() {
       const signal = (this.abort = new AbortController()).signal
@@ -167,13 +162,15 @@ const menuLinks = [
       )
 
       const darkModeBtn = this.querySelector('#toggleDarkMode') as HTMLElement
-      darkModeBtn.dataset.theme = localStorage.getItem('theme') || 'system'
       darkModeBtn.addEventListener(
         'click',
         () => {
-          const newTheme = setTheme(undefined, true)
-          darkModeBtn.dataset.theme = newTheme
-          showToast({ message: `Set theme to ${newTheme}` })
+          const theme = themes[(themes.indexOf(darkModeBtn.dataset.theme!) + 1) % themes.length]
+          localStorage.setItem('theme', theme)
+          window.applyTheme()
+          darkModeBtn.dataset.theme = theme
+          darkModeBtn.ariaLabel = `Theme: ${theme}`
+          showToast({ message: `Set theme to ${theme}` })
         },
         { signal }
       )

@@ -35,7 +35,7 @@ const posts = readdirSync(post_dir)
     id: file.replace(/\.(md|mdx)$/u, ''),
     data: parseFrontmatter(readFileSync(new URL(file, post_dir), 'utf8')).frontmatter
   }))
-const post_ids = posts.map((post) => post.id)
+const post_ids = posts.filter(({ data }) => !data.draft).map((post) => post.id)
 const post_dates = new Map(
   posts.map(({ id, data }) => [
     `/blog/${id}`,

@@ -20,20 +20,6 @@ export interface SiteMeta {
   publication?: (typeof publicationsData)[number]
 }
 
-export interface SocialLink {
-  name:
-    | 'coolapk'
-    | 'telegram'
-    | 'github'
-    | 'bilibili'
-    | 'twitter'
-    | 'zhihu'
-    | 'steam'
-    | 'netease_music'
-    | 'mail'
-  url: string
-}
-
 export type CardListData = {
   title: string
   list: CardList
@@ -65,28 +51,11 @@ export interface SiteConfig {
   blog: {
     pageSize: number
   }
-
-  seo: {
-    telegramChannel?: string
-  }
-}
-
-export interface FooterConfig {
-  registration?: {
-    url: string
-    text: string
-  }
-  mengICP?: {
-    url: string
-    text: string
-  }
-  socialLinks: SocialLink[]
 }
 
 export interface IntegrationConfig {
   waline: {
-    enable: boolean
-    server?: string
+    server: string
     additionalConfigs: Record<string, unknown>
   }
   links: {

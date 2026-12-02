@@ -34,13 +34,16 @@ async function setup({ production = true, origin = 'https://www.lyt0112.com', vi
       return () => { read.stopped = true }
     })
   }, { context })
+  const config = new SyntheticModule(['integrationConfig'], function () {
+    this.setExport('integrationConfig', { waline: { server: 'https://waline.lyt0112.com' } })
+  }, { context })
   const module = new SourceTextModule(source, {
     context,
     initializeImportMeta(meta) {
       meta.env = { PROD: production, SITE: 'https://www.lyt0112.com/' }
     }
   })
-  await module.link(() => waline)
+  await module.link((specifier) => (specifier === '@/site-config' ? config : waline))
   await module.evaluate()
   const entry = new SourceTextModule(head_script, { context })
   await entry.link(() => module)

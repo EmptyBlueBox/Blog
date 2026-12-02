@@ -35,7 +35,6 @@ const {
   data: { description, heroImage, publishDate, title, updatedDate }
 } = post
 const socialImage = cdnImage(heroImage?.asset ?? 'site/og/social-card.jpg').src
-const primaryColor = post.data.heroImage?.color ?? 'hsl(var(--primary) / var(--tw-text-opacity))'
 const hasMath = /\$\$|\$[^$\n]+\$/.test(post.body ?? '')
 const has_mermaid = /```mermaid/.test(post.body ?? '')
 const heroImageUrl = new URL(socialImage, Astro.site).href
@@ -107,7 +106,7 @@ const articleStructuredData = [
     title,
     updatedDate: updatedDate?.toISOString()
   }}
-  highlightColor={primaryColor}
+  highlightColor={heroImage?.color}
   pageviewPath={commentPath}
 >
   {hasMath && <link rel='stylesheet' href={katexCss} />}

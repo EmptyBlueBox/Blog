@@ -31,7 +31,7 @@ const render_content = async (post: CollectionEntry<'post'>, site: URL) => {
     .replace(/<svg\b[^>]*>[\s\S]*?<\/svg>/gu, '')
     .replace(/\son[a-z]+="[^"]*"/gu, '')
     .replace(
-      /\b(src|href)="(?!https?:|data:|mailto:|#)([^"]+)"/gu,
+      /\b(src|href)="(?!https?:|data:|mailto:)([^"]+)"/gu,
       (_, name, path) => `${name}="${new URL(path, url).href}"`
     )
 }

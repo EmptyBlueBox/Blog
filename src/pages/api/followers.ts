@@ -1,4 +1,5 @@
 import type { APIRoute } from 'astro'
+import { followerStats } from '@/data/follower_stats'
 
 export const prerender = false
 
@@ -13,6 +14,7 @@ const sources: Record<string, ((id: string) => Promise<number>)[]> = {
     async (id) => (await get_json(`https://api.github.com/users/${id}`)).followers,
     async (id) => (await get_json(`https://api.swo.moe/stats/github/${id}`)).count
   ],
+  x: [async (id) => (await get_json(`https://api.fxtwitter.com/${id}`)).user.followers],
   zhihu: [
     async (id) =>
       (await get_json(`https://www.zhihu.com/api/v4/members/${id}?include=follower_count`))
@@ -28,8 +30,9 @@ const sources: Record<string, ((id: string) => Promise<number>)[]> = {
 }
 
 export const GET: APIRoute = async ({ url }) => {
-  const id = encodeURIComponent(url.searchParams.get('id')!)
-  for (const source of sources[url.searchParams.get('platform')!]) {
+  const [, platform] = url.search.match(/^\?platform=([a-z]+)$/)!
+  const { id } = followerStats.find((item) => item.platform.toLowerCase() === platform)!
+  for (const source of sources[platform]) {
     try {
       const count = await source(id)
       if (Number.isFinite(count))
@@ -41,5 +44,5 @@ export const GET: APIRoute = async ({ url }) => {
       continue
     }
   }
-  return Response.json({}, { headers: { 'Cache-Control': 'public, s-maxage=60' } })
+  throw new Error(`No follower count for ${platform}`)
 }

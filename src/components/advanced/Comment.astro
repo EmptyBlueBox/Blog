@@ -2,20 +2,13 @@
 import walineStyles from '@waline/client/waline.css?url'
 
 import { cn } from '@/utils'
-import { integrationConfig } from '@/site-config'
 
 const { class: className, path = Astro.url.pathname } = Astro.props
 ---
 
-{
-  integrationConfig.waline.enable && (
-    <comment-component data-path={path} data-styles={walineStyles}>
-      <div id='waline' class={cn('not-prose min-h-32', className)}>
-        Loading comments...
-      </div>
-    </comment-component>
-  )
-}
+<comment-component data-path={path} data-styles={walineStyles}>
+  <div id='waline' class={cn('not-prose min-h-32', className)}>Loading comments...</div>
+</comment-component>
 
 <script>
   import type { WalineInstance } from '@waline/client'
@@ -35,7 +28,7 @@ const { class: className, path = Astro.url.pathname } = Astro.props
       if (!this.isConnected) return
       this.instance = init({
         el: this.querySelector('#waline') as HTMLElement,
-        serverURL: integrationConfig.waline.server!,
+        serverURL: integrationConfig.waline.server,
         path: this.dataset.path!,
         reaction: ['/icons/heart-item.svg'],
         ...integrationConfig.waline.additionalConfigs,
@@ -61,7 +54,7 @@ const { class: className, path = Astro.url.pathname } = Astro.props
     }
   }
 
-  if (integrationConfig.waline.enable) customElements.define('comment-component', Comment)
+  customElements.define('comment-component', Comment)
 </script>
 
 <style>

@@ -4,7 +4,6 @@ interface SubstatsItem {
   icon: string
   link: string
   text: string
-  id: string
   count?: number
 }
 
@@ -15,14 +14,13 @@ const { stats } = Astro.props as { stats: SubstatsItem[] }
   class='border-border/60 grid grid-cols-1 gap-3 rounded-xl border bg-transparent p-2 sm:grid-cols-2 sm:p-3'
 >
   {
-    stats.map(({ link, platform, icon, text, id, count }) => (
+    stats.map(({ link, platform, icon, text, count }) => (
       <a
         class='group text-muted-foreground hover:text-primary font-medium no-underline'
         href={link}
         target='_blank'
         rel='noopener noreferrer'
         data-platform={platform.toLowerCase()}
-        data-id={id}
       >
         <div class='card-hover flex items-center gap-3 rounded-lg border border-transparent px-3 py-2'>
           <svg class='text-foreground group-hover:text-primary size-6 transition-colors'>
@@ -45,12 +43,9 @@ const { stats } = Astro.props as { stats: SubstatsItem[] }
   class Substats extends HTMLElement {
     connectedCallback() {
       this.querySelectorAll<HTMLElement>('[data-platform]').forEach(async (item) => {
-        const { platform, id } = item.dataset
-        const count =
-          platform === 'x'
-            ? (await (await fetch(`https://api.fxtwitter.com/${id}`)).json()).user.followers
-            : (await (await fetch(`/api/followers?platform=${platform}&id=${id}`)).json()).count
-        if (count === undefined) return
+        const response = await fetch(`/api/followers?platform=${item.dataset.platform}`)
+        if (!response.ok) return
+        const { count } = await response.json()
         const samp = item.querySelector('samp')!
         samp.textContent = count.toString()
         samp.parentElement!.hidden = false

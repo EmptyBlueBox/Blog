@@ -1,4 +1,5 @@
 ---
+import { followerStats } from '@/data/follower_stats'
 import { links } from '@/data/links'
 import { extendedSocialLinks } from '@/data/social_links'
 import PageLayout from '@/layouts/CommonPage.astro'
@@ -73,40 +74,7 @@ const friendLinkFields = [
 
   <p></p>
 
-  <Substats
-    stats={[
-      {
-        platform: 'GitHub',
-        icon: 'social.svg#mingcute-github-line',
-        link: 'https://github.com/EmptyBlueBox',
-        text: 'followers',
-        id: 'EmptyBlueBox'
-      },
-      {
-        platform: 'X',
-        icon: 'social.svg#mingcute-x-line',
-        link: 'https://x.com/YutongLiang_',
-        text: 'followers',
-        id: 'YutongLiang_',
-        count: 396
-      },
-      {
-        platform: 'Bilibili',
-        icon: 'social.svg#ri-bilibili-line',
-        link: 'https://space.bilibili.com/214390234',
-        text: 'fans',
-        id: '214390234'
-      },
-      {
-        platform: 'Zhihu',
-        icon: 'social.svg#ri-zhihu-line',
-        link: 'https://www.zhihu.com/people/emptyblue',
-        text: 'followers',
-        id: 'emptyblue',
-        count: 591
-      }
-    ]}
-  />
+  <Substats stats={followerStats} />
 
   <p></p>
   <h2 id='friend-links'>Friend Links</h2>

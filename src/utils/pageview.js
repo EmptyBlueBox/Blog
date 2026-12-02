@@ -1,6 +1,8 @@
 import { pageviewCount } from '@waline/client/pageview'
 
-const server_url = 'https://waline.lyt0112.com'
+import { integrationConfig } from '@/site-config'
+
+const server_url = integrationConfig.waline.server
 const summary_key = 'site_pageview_summary_v2'
 const summary_expiry = 10 * 60 * 1000
 let summary_request

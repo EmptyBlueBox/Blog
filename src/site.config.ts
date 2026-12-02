@@ -1,4 +1,4 @@
-import type { CardListData, FooterConfig, IntegrationConfig, SiteConfig } from '@/types'
+import type { CardListData, IntegrationConfig, SiteConfig } from '@/types'
 
 export const siteConfig: SiteConfig = {
   author: 'Yutong Liang',
@@ -20,18 +20,11 @@ export const siteConfig: SiteConfig = {
 
   blog: {
     pageSize: 8
-  },
-
-  seo: {}
-}
-
-export const footerConfig: FooterConfig = {
-  socialLinks: []
+  }
 }
 
 export const integrationConfig: IntegrationConfig = {
   waline: {
-    enable: true,
     server: 'https://waline.lyt0112.com',
     additionalConfigs: {
       pageview: false,

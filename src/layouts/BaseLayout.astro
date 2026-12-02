@@ -32,9 +32,7 @@ const {
   class: className
 } = Astro.props
 
-const has_highlight_color =
-  highlightColor && highlightColor !== 'hsl(var(--primary) / var(--tw-text-opacity))'
-const highlight_style = has_highlight_color ? `--highlight-color: ${highlightColor}` : undefined
+const highlight_style = highlightColor && `--highlight-color: ${highlightColor}`
 ---
 
 <html lang={meta.lang ?? siteConfig.lang}>
@@ -65,7 +63,7 @@ const highlight_style = has_highlight_color ? `--highlight-color: ${highlightCol
     style={highlight_style}
   >
     {
-      (tinted || has_highlight_color) && (
+      (tinted || highlightColor) && (
         <div
           class='pointer-events-none absolute start-0 top-0 z-0 h-1/2 w-full opacity-25'
           style='background-image: linear-gradient(var(--highlight-color, #659eb966), transparent)'

@@ -42,10 +42,8 @@ const toc = generateToc(headings)
       headings: HTMLElement[] = []
       tocLinks: TOCLink[] = []
       headingProgress: Record<string, HeadingProgress> = {}
-
-      constructor() {
-        super()
-      }
+      headingOffsets: { id: string; offsetTop: number; offsetHeight: number }[] = []
+      postOffset = 0
 
       initializeHeadings() {
         this.headings = Array.from(
@@ -58,24 +56,23 @@ const toc = generateToc(headings)
         }))
       }
 
-      updatePositionAndStyle = () => {
-        const windowHeight = window.innerHeight
-        const scrollY = window.scrollY
+      measure() {
         const contentEl = document.querySelector('#content') as HTMLElement
-
-        const contentTop = contentEl?.offsetTop || 0
-        const contentHeight = contentEl?.offsetHeight || 0
-        const pageOffset = scrollY
-        const postOffset = contentTop + contentHeight + 127
-
-        const headingOffsets = this.headings.map((el) => ({
+        this.postOffset = contentEl.offsetTop + contentEl.offsetHeight + 127
+        this.headingOffsets = this.headings.map((el) => ({
           id: el.id,
           offsetTop: el.offsetTop,
           offsetHeight: el.offsetHeight
         }))
+      }
 
-        headingOffsets.forEach((headingData, index) => {
-          const nextHeadingTop = headingOffsets[index + 1]?.offsetTop || postOffset
+      updatePositionAndStyle = () => {
+        if (!this.checkVisibility()) return
+        const windowHeight = window.innerHeight
+        const pageOffset = window.scrollY
+
+        this.headingOffsets.forEach((headingData, index) => {
+          const nextHeadingTop = this.headingOffsets[index + 1]?.offsetTop || this.postOffset
           const range = [
             headingData.offsetTop - pageOffset,
             nextHeadingTop - pageOffset - headingData.offsetHeight
@@ -142,7 +139,13 @@ const toc = generateToc(headings)
           }
         }
 
-        this.updatePositionAndStyle()
+        const observer = new ResizeObserver(() => {
+          if (!this.checkVisibility()) return
+          this.measure()
+          this.updatePositionAndStyle()
+        })
+        observer.observe(document.body)
+        signal.addEventListener('abort', () => observer.disconnect())
         window.addEventListener('scroll', throttledUpdate, { passive: true, signal })
       }
 

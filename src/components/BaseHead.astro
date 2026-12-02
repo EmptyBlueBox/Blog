@@ -4,7 +4,7 @@ import type { SiteMeta } from '@/types'
 import { ClientRouter } from 'astro:transitions'
 
 import StructuredData from '@/components/StructuredData.astro'
-import { siteConfig } from '@/site-config'
+import { integrationConfig, siteConfig } from '@/site-config'
 
 type Props = SiteMeta
 
@@ -71,17 +71,13 @@ const pageStructuredData = publication
 ---
 
 <meta charset='utf-8' />
-<meta
-  content='width=device-width, initial-scale=1.0, shrink-to-fit=no, viewport-fit=cover'
-  name='viewport'
-/>
-<meta content='IE=edge' http-equiv='X-UA-Compatible' />
+<meta content='width=device-width, initial-scale=1.0, viewport-fit=cover' name='viewport' />
 <title>{siteTitle}</title>
 
 <link rel='icon' type='image/svg+xml' href='/favicon/favicon.svg?v=5' />
 <link rel='manifest' href='/favicon/site.webmanifest' />
 
-<link rel='preconnect' href='https://waline.lyt0112.com' crossorigin />
+<link rel='preconnect' href={integrationConfig.waline.server} crossorigin />
 <link rel='preconnect' href='https://cdn.lyt0112.com' />
 
 {
@@ -102,10 +98,8 @@ const pageStructuredData = publication
   ))
 }
 
-<meta content={siteTitle} name='title' />
 <meta content={description} name='description' />
 <meta content={siteConfig.author} name='author' />
-<meta content={pageLang} http-equiv='content-language' />
 {noindex && <meta content='noindex, nofollow' name='robots' />}
 {!noindex && imagePreview && <meta content={`max-image-preview:${imagePreview}`} name='robots' />}
 
@@ -134,12 +128,6 @@ const pageStructuredData = publication
 <meta content={title} property='twitter:title' />
 <meta content={description} property='twitter:description' />
 <meta content={socialImageURL} property='twitter:image' />
-
-{
-  siteConfig.seo.telegramChannel && (
-    <meta name='telegram:channel' content={siteConfig.seo.telegramChannel} />
-  )
-}
 
 <link href='/sitemap-index.xml' rel='sitemap' />
 

@@ -57,6 +57,7 @@ const toc = generateToc(headings)
         role='dialog'
         aria-modal='true'
         aria-labelledby='mobile-toc-title'
+        inert
       >
         <div class='mb-2 flex items-center justify-between'>
           <h2 id='mobile-toc-title' class='text-base font-semibold'>
@@ -108,12 +109,16 @@ const toc = generateToc(headings)
         const articleElement = document.getElementById('content') as HTMLElement
 
         const open = () => {
+          panel.inert = false
           panel.classList.remove('opacity-0', 'scale-95', 'translate-y-4', 'pointer-events-none')
           backdrop.classList.remove('opacity-0', 'pointer-events-none')
           btn.setAttribute('aria-expanded', 'true')
+          closeBtn.focus()
         }
 
         const close = () => {
+          if (panel.contains(document.activeElement)) btn.focus({ preventScroll: true })
+          panel.inert = true
           panel.classList.add('opacity-0', 'scale-95', 'translate-y-4', 'pointer-events-none')
           backdrop.classList.add('opacity-0', 'pointer-events-none')
           btn.setAttribute('aria-expanded', 'false')
